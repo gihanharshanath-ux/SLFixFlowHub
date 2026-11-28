@@ -1,0 +1,3097 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixFlow Hub | 60 Tech Troubleshooting &amp; Spreadsheet Formula Guides</title>
+  <meta name="description" content="Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues with interactive checklists and copyable snippets." />
+  <meta name="google-site-verification" content="c2tr8iFp-kxgRPqujhlsaFhsfOVHXO-_e7P728Vnv28" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://gihanharshanath-ux.github.io/FixFlowHub/" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FixFlow Hub" />
+  <meta property="og:title" content="FixFlow Hub | 60 Tech Troubleshooting &amp; Spreadsheet Formula Guides" />
+  <meta property="og:description" content="Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues with interactive checklists and copyable snippets." />
+  <meta property="og:url" content="https://gihanharshanath-ux.github.io/FixFlowHub/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="FixFlow Hub | 60 Tech Troubleshooting &amp; Spreadsheet Formula Guides" />
+  <meta name="twitter:description" content="Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "FixFlow Hub",
+  "url": "https://gihanharshanath-ux.github.io/FixFlowHub/",
+  "description": "Step-by-step fixes for Windows and macOS error codes, Excel and Google Sheets formulas, and software or developer issues with interactive checklists and copyable snippets."
+}
+  </script>
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#1e3a8a'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom scrollbar for code snippets and long lists */
+    pre::-webkit-scrollbar {
+      height: 8px;
+      width: 8px;
+    }
+    pre::-webkit-scrollbar-track {
+      background: #0f172a;
+      border-radius: 9999px;
+    }
+    pre::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    pre::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white flex flex-col min-h-screen">
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand Logo -->
+        <a href="#/" class="flex items-center gap-2.5 shrink-0 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-indigo-700 text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">FixFlow<span class="text-brand-600">Hub</span></span>
+            <span class="hidden sm:inline-block ml-2 text-[11px] font-semibold uppercase tracking-wider bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">60 Guides (සිංහල)</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600" aria-label="Primary Navigation">
+          <a href="#/" class="hover:text-brand-600 transition-colors">සියලුම Guides</a>
+          <a href="#/" onclick="jumpCategory('Windows & Mac Errors')" class="hover:text-brand-600 transition-colors">Windows &amp; Mac</a>
+          <a href="#/" onclick="jumpCategory('Excel & Google Sheets')" class="hover:text-brand-600 transition-colors">Excel &amp; Sheets</a>
+          <a href="#/" onclick="jumpCategory('Software & Dev Fixes')" class="hover:text-brand-600 transition-colors">Software &amp; Dev</a>
+          <a href="#quick-reference" class="hover:text-brand-600 transition-colors">Quick Lookup (සොයන්න)</a>
+        </nav>
+
+        <!-- Saved Bookmarks Button -->
+        <div class="flex items-center gap-2">
+          <button
+            id="headerSavedBtn"
+            type="button"
+            onclick="toggleSavedFromHeader()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 text-xs sm:text-sm font-semibold transition-colors"
+          >
+            <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" />
+            </svg>
+            <span>Saved ඒවා</span>
+            <span id="headerSavedCount" class="px-1.5 py-0.5 rounded-md bg-white text-amber-800 text-xs font-bold border border-amber-200">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== ADSENSE TOP AD SLOT ==================== -->
+  <!-- Clearly labeled and spaced away from interactive controls -->
+  <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 mt-6 mb-4">
+    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center min-h-[104px]">
+      <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1.5">Advertisement</span>
+      <div class="w-full max-w-[728px] min-h-[72px] bg-white rounded-xl border border-slate-200 flex items-center justify-center px-4 py-2 text-slate-400 text-xs sm:text-sm">
+        <span>Google AdSense Responsive Leaderboard Slot (728×90 / 320×100)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DYNAMIC ROUTE CONTAINER ==================== -->
+  <div id="appContainer" class="flex-grow">
+    <!-- Rendered dynamically by router (#/ and #/guides/<slug>) -->
+  </div>
+
+  <!-- ==================== ADSENSE FOOTER AD SLOT ==================== -->
+  <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 my-8">
+    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center min-h-[104px]">
+      <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1.5">Advertisement</span>
+      <div class="w-full max-w-[970px] min-h-[72px] bg-white rounded-xl border border-slate-200 flex items-center justify-center px-4 py-2 text-slate-400 text-xs sm:text-sm">
+        <span>Google AdSense Multiplex / Footer Banner Slot</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER WITH LEGAL LINKS ==================== -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-slate-800">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold text-sm">FF</div>
+            <span class="text-lg font-extrabold text-white">FixFlow<span class="text-brand-400">Hub</span></span>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Windows, macOS, Excel, Google Sheets සහ නවීන Software මෙවලම් සඳහා වේගවත් හා නිවැරදි Troubleshooting පියවර, Formula උදාහරණ සහ Developer විසඳුම් සිංහලෙන්.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Categories (ප්‍රවර්ග)</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#/" onclick="jumpCategory('Windows & Mac Errors')" class="hover:text-white transition-colors">Windows &amp; Mac Errors (20)</a></li>
+            <li><a href="#/" onclick="jumpCategory('Excel & Google Sheets')" class="hover:text-white transition-colors">Excel &amp; Google Sheets (20)</a></li>
+            <li><a href="#/" onclick="jumpCategory('Software & Dev Fixes')" class="hover:text-white transition-colors">Software &amp; Dev Fixes (20)</a></li>
+            <li><a href="#quick-reference" class="hover:text-white transition-colors">Error &amp; Formula Lookup</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Company &amp; Legal (තොරතුරු)</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><button type="button" onclick="openLegalModal('about')" class="hover:text-white transition-colors text-left">About Us (අප ගැන)</button></li>
+            <li><button type="button" onclick="openLegalModal('contact')" class="hover:text-white transition-colors text-left">Contact Us (සම්බන්ධ වන්න)</button></li>
+            <li><button type="button" onclick="openLegalModal('privacy')" class="hover:text-white transition-colors text-left">Privacy Policy</button></li>
+            <li><button type="button" onclick="openLegalModal('terms')" class="hover:text-white transition-colors text-left">Terms &amp; Conditions</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <p>&copy; <span id="copyrightYear"></span> FixFlow Hub. All rights reserved.</p>
+        <p>සියලුම Diagnostic Checklists සහ Bookmarks ඔබගේ Browser එක තුළ Locally සුරැකේ.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LEGAL MODAL ==================== -->
+  <div id="legalModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+        <h2 id="legalModalTitle" class="text-lg font-bold text-slate-900">Legal Notice</h2>
+        <button type="button" onclick="closeLegalModal()" aria-label="Close modal" class="p-2 rounded-xl text-slate-500 hover:text-slate-800 hover:bg-slate-200/70 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="legalModalBody" class="p-6 text-sm text-slate-600 space-y-4 max-h-[70vh] overflow-y-auto leading-relaxed"></div>
+      <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end">
+        <button type="button" onclick="closeLegalModal()" class="px-5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-colors">Close (වසන්න)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 flex items-center gap-2.5 text-sm font-medium">
+      <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+        </svg>
+      </span>
+      <span id="toastText">Clipboard වෙත Copy කරන ලදී!</span>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION DATA & ROUTER ==================== -->
+  <script>
+    // Set copyright year safely
+    document.getElementById('copyrightYear').textContent = String(new Date().getFullYear());
+
+    // Helper to convert title + id into URL-safe slug
+    function makeSlug(id, title) {
+      const base = title
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+      return `${id}-${base}`;
+    }
+
+    // 60 Distinct Guides:
+    // 1-20: Windows & Mac Errors
+    // 21-40: Excel & Google Sheets
+    // 41-60: Software & Dev Fixes
+    const RAW_GUIDES = [
+      // ---------------- WINDOWS & MAC ERRORS (1-20) ----------------
+      {
+        id: 1,
+        title: "Fix Windows Update Error 0x80070005 (Access Denied)",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Resolve permission blocks preventing Windows Update components and SoftwareDistribution folders from applying patches.",
+        steps: [
+          "Open Start, type Command Prompt, right-click it, and choose Run as administrator.",
+          "Stop the Windows Update and Background Intelligent Transfer services (wuauserv and bits).",
+          "Rename the SoftwareDistribution and catroot2 folders so Windows rebuilds clean cache directories.",
+          "Restart the update services and run the built-in Windows Update troubleshooter from Settings > System > Troubleshoot."
+        ],
+        checklist: [
+          "Signed in with an Administrator account",
+          "Paused third-party antivirus shields temporarily during update",
+          "Checked free disk space on C: drive (at least 15 GB free)",
+          "Rebooted PC after resetting update components"
+        ],
+        snippets: [
+          {
+            label: "Reset Update Services (CMD Admin)",
+            code: "net stop wuauserv\nnet stop bits\nnet stop cryptsvc\nren C:\\Windows\\SoftwareDistribution SoftwareDistribution.old\nren C:\\Windows\\System32\\catroot2 catroot2.old\nnet start wuauserv\nnet start bits\nnet start cryptsvc"
+          },
+          {
+            label: "Run DISM & SFC Health Check",
+            code: "DISM /Online /Cleanup-Image /RestoreHealth\nsfc /scannow"
+          }
+        ],
+        faqs: [
+          { q: "Does renaming SoftwareDistribution delete my personal files?", a: "No. It only clears cached Windows Update installer files, which Windows recreates cleanly." },
+          { q: "What if error 0x80070005 returns on a specific cumulative update?", a: "Download the standalone .msu package from the Microsoft Update Catalog and install it manually." }
+        ]
+      },
+      {
+        id: 2,
+        title: "Fix Windows Update Error 0x80244022 & Download Stalls",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Clear network timeouts and Delivery Optimization stalls when Windows Update fails to reach update servers.",
+        steps: [
+          "Verify that your system date, time, and time zone are set automatically in Settings > Time & language.",
+          "Disable VPN or proxy servers temporarily if update downloads hang at 0% or time out.",
+          "Reset Winsock and flush DNS cache in an elevated Command Prompt.",
+          "Retry checking for updates and ensure Delivery Optimization is enabled."
+        ],
+        checklist: [
+          "System date and time match current UTC/local time",
+          "VPN and custom HTTP proxy disabled",
+          "DNS cache flushed and Winsock reset",
+          "Windows Update checked again after reboot"
+        ],
+        snippets: [
+          {
+            label: "Flush DNS & Reset Winsock",
+            code: "ipconfig /flushdns\nnetsh winsock reset\nnetsh int ip reset"
+          }
+        ],
+        faqs: [
+          { q: "Why does error 0x80244022 happen on corporate or school networks?", a: "Firewalls or WSUS proxy settings can block Windows Update endpoints when off-network." }
+        ]
+      },
+      {
+        id: 3,
+        title: "Fix Blue Screen INACCESSIBLE_BOOT_DEVICE (0x0000007B)",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Intermediate",
+        timeToFix: "10 min",
+        summary: "Recover a Windows system that blue-screens on startup due to SATA/NVMe controller mode or corrupted boot configuration.",
+        steps: [
+          "Restart and enter UEFI/BIOS firmware settings (typically F2, F12, or Del at boot).",
+          "Check Storage / SATA Operation mode (AHCI vs. RAID/Intel VMD) and restore the setting used when Windows was installed.",
+          "Boot into Windows Recovery Environment (WinRE) via installation media or 3 interrupted boots.",
+          "Run Startup Repair and rebuild the Boot Configuration Data (BCD) store."
+        ],
+        checklist: [
+          "Confirmed NVMe/SATA drive is detected inside UEFI/BIOS",
+          "Checked storage mode matches original Windows install",
+          "Ran Startup Repair from Troubleshoot > Advanced options",
+          "Rebuilt BCD entries if boot menu was missing"
+        ],
+        snippets: [
+          {
+            label: "Rebuild BCD in WinRE Command Prompt",
+            code: "bootrec /fixmbr\nbootrec /fixboot\nbootrec /scanos\nbootrec /rebuildbcd"
+          }
+        ],
+        faqs: [
+          { q: "Why did switching RAID to AHCI in BIOS cause INACCESSIBLE_BOOT_DEVICE?", a: "Windows disables the AHCI driver at boot when installed under RAID unless you enable Safe Boot minimal mode first." }
+        ]
+      },
+      {
+        id: 4,
+        title: "Fix Windows Wi-Fi Connected Without Internet Access",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Troubleshoot DHCP lease failures, stale ARP entries, or broken DNS resolvers when Windows shows 'No internet, secured'.",
+        steps: [
+          "Toggle Wi-Fi off and on, or test another device on the same router to isolate ISP vs. PC issues.",
+          "Release and renew your IPv4/IPv6 DHCP lease and flush the DNS resolver cache.",
+          "Switch DNS temporarily to a reliable public resolver (such as 1.1.1.1 or 8.8.8.8) in network adapter properties.",
+          "Update or roll back the wireless network adapter driver in Device Manager if drops persist."
+        ],
+        checklist: [
+          "Confirmed router itself has active internet connectivity",
+          "Renewed IP address and flushed DNS cache",
+          "Tested public DNS resolver",
+          "Checked Airplane Mode and MAC address randomization"
+        ],
+        snippets: [
+          {
+            label: "Renew IP & Refresh Network Stack",
+            code: "ipconfig /release\nipconfig /renew\nipconfig /flushdns\narp -d *"
+          }
+        ],
+        faqs: [
+          { q: "Why does Wi-Fi work on my phone but say 'No internet' on Windows?", a: "A corrupted IP lease, static IP conflict, or outdated Wi-Fi driver on Windows can block traffic even when the router is online." }
+        ]
+      },
+      {
+        id: 5,
+        title: "Fix No Sound / Audio Service Not Running in Windows",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Restore missing speakers, muted output devices, and stopped Windows Audio services.",
+        steps: [
+          "Click the volume icon in the taskbar and verify the correct playback device is selected (not a monitor or Bluetooth headset).",
+          "Open Services (services.msc) and ensure Windows Audio and Windows Audio Endpoint Builder are Running and set to Automatic.",
+          "Open Device Manager > Sound, video and game controllers and scan for hardware changes.",
+          "Disable audio enhancements or test the generic High Definition Audio Device driver if a vendor update broke sound."
+        ],
+        checklist: [
+          "Verified active output device and volume level",
+          "Windows Audio service running and set to Automatic",
+          "Checked physical cable or Bluetooth connection",
+          "Tested after restarting audio services"
+        ],
+        snippets: [
+          {
+            label: "Restart Windows Audio Services (PowerShell Admin)",
+            code: "Restart-Service -Name \"Audiosrv\" -Force\nRestart-Service -Name \"AudioEndpointBuilder\" -Force"
+          }
+        ],
+        faqs: [
+          { q: "Why did sound disappear right after a Windows feature update?", a: "Feature updates sometimes overwrite OEM audio drivers with a generic driver that routes output to the wrong endpoint." }
+        ]
+      },
+      {
+        id: 6,
+        title: "Fix 100% Disk or High CPU Usage on Windows",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "8 min",
+        summary: "Identify runaway background tasks, search indexing loops, or startup bloat slowing down Windows.",
+        steps: [
+          "Press Ctrl + Shift + Esc to open Task Manager and sort by CPU, Memory, and Disk to spot the exact offending process.",
+          "Disable unnecessary startup apps under the Startup apps tab and set heavy background tasks to Manual where appropriate.",
+          "Scan system files with SFC and DISM to repair corrupted OS binaries causing background loops.",
+          "Check drive health and ensure Windows is installed on an SSD rather than a aging mechanical HDD."
+        ],
+        checklist: [
+          "Identified top CPU/Disk consumer in Task Manager",
+          "Disabled non-essential startup programs",
+          "Ran system file integrity check",
+          "Installed pending manufacturer chipset/firmware updates"
+        ],
+        snippets: [
+          {
+            label: "Check Top Processes via PowerShell",
+            code: "Get-Process | Sort-Object CPU -Descending | Select-Object -First 10 Name, CPU, WorkingSet"
+          }
+        ],
+        faqs: [
+          { q: "Is brief 100% disk usage normal right after booting?", a: "Yes, for the first 1–2 minutes while background services initialize, but sustained 100% usage points to a stuck service or failing drive." }
+        ]
+      },
+      {
+        id: 7,
+        title: "Fix Microsoft Store Error 0x80070422 or Download Stuck",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Unblock Microsoft Store app downloads when Windows Update service is disabled or store cache is corrupted.",
+        steps: [
+          "Verify Windows Update (wuauserv) is enabled—Microsoft Store relies on it even for app installs.",
+          "Run wsreset.exe to clear the Microsoft Store cache and reopen the Store window.",
+          "Sign out and sign back into your Microsoft account inside the Store app.",
+          "Re-register the Microsoft Store package via PowerShell if the app fails to launch."
+        ],
+        checklist: [
+          "Windows Update service set to Manual or Automatic (not Disabled)",
+          "Ran wsreset.exe cache reset",
+          "Confirmed region and time settings match your account",
+          "Checked for pending Store library updates"
+        ],
+        snippets: [
+          {
+            label: "Re-register Microsoft Store (PowerShell)",
+            code: "Get-AppXPackage *WindowsStore* -AllUsers | Foreach {Add-AppxPackage -DisableDevelopmentMode -Register \"$($_.InstallLocation)\\AppXManifest.xml\"}"
+          }
+        ],
+        faqs: [
+          { q: "Why does error 0x80070422 appear specifically?", a: "Error code 0x80070422 means a required service (usually Windows Update) is disabled." }
+        ]
+      },
+      {
+        id: 8,
+        title: "Fix Windows Print Spooler Crashing or Stuck Print Jobs",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Clear corrupted print queue files and restart the Spooler service when documents stay stuck as 'Deleting' or 'Error'.",
+        steps: [
+          "Open an elevated Command Prompt and stop the Print Spooler service.",
+          "Delete stuck temporary spool files (.shd and .spl) inside C:\\Windows\\System32\\spool\\PRINTERS.",
+          "Start the Print Spooler service again.",
+          "Ensure the printer is set to 'Use Printer Online' and test a Windows Test Page."
+        ],
+        checklist: [
+          "Stopped Spooler service before deleting spool files",
+          "Cleared stuck files in spool\\PRINTERS",
+          "Restarted Spooler service",
+          "Verified printer is online and not paused"
+        ],
+        snippets: [
+          {
+            label: "Clear Print Queue & Restart Spooler (CMD Admin)",
+            code: "net stop spooler\ndel /Q /F %systemroot%\\System32\\spool\\PRINTERS\\*.*\nnet start spooler"
+          }
+        ],
+        faqs: [
+          { q: "Will deleting files in the PRINTERS folder delete my documents?", a: "It only removes pending print spool jobs that were already sent to the printer queue, not your original saved files." }
+        ]
+      },
+      {
+        id: 9,
+        title: "Fix macOS 'App Is Damaged and Can't Be Opened' (Gatekeeper)",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Beginner",
+        timeToFix: "3 min",
+        summary: "Resolve macOS Gatekeeper quarantine blocks on downloaded apps or scripts that are not notarized.",
+        steps: [
+          "Make sure the app has been moved into the /Applications folder and extracted from its archive properly.",
+          "Check System Settings > Privacy & Security to see if macOS offered an 'Open Anyway' option.",
+          "If needed, remove the com.apple.quarantine extended attribute in Terminal.",
+          "Reopen the application and verify its behavior."
+        ],
+        checklist: [
+          "Moved app out of disk image (.dmg) into Applications",
+          "Verified source of the software is trustworthy",
+          "Cleared quarantine attribute if required",
+          "Granted required permissions in Privacy & Security"
+        ],
+        snippets: [
+          {
+            label: "Remove Quarantine Flag in Terminal",
+            code: "xattr -cr /Applications/YourAppName.app"
+          }
+        ],
+        faqs: [
+          { q: "Does 'is damaged' always mean the file is corrupt?", a: "No. On macOS, Gatekeeper frequently displays that message when an app carries a quarantine flag or fails notarization checks." }
+        ]
+      },
+      {
+        id: 10,
+        title: "Fix macOS Finder Freezing or Slow Network/External Drives",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Relaunch a frozen Finder, eject hung volumes safely, and speed up sluggish SMB/external folder browsing.",
+        steps: [
+          "Press Option + Command + Esc to open Force Quit Applications and relaunch Finder.",
+          "Check if a cloud drive, external SSD, or network share is timing out while Finder waits on it.",
+          "Reset Finder preferences if windows or view states are corrupted.",
+          "Restart the Mac if kernel tasks or I/O wait remain high."
+        ],
+        checklist: [
+          "Relaunched Finder via Force Quit menu",
+          "Disconnected unresponsive network mounts or hubs",
+          "Checked available free storage on Macintosh HD",
+          "Tested in a new Finder window"
+        ],
+        snippets: [
+          {
+            label: "Relaunch Finder via Terminal",
+            code: "killall Finder"
+          }
+        ],
+        faqs: [
+          { q: "Is it safe to killall Finder?", a: "Yes. macOS automatically restarts Finder immediately with a fresh process." }
+        ]
+      },
+      {
+        id: 11,
+        title: "Fix macOS Disk Errors & Permission Issues with First Aid",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Intermediate",
+        timeToFix: "10 min",
+        summary: "Repair APFS volume directory errors and verify internal or external drives using Disk Utility First Aid.",
+        steps: [
+          "Back up important data before running disk repairs.",
+          "Open Disk Utility (Applications > Utilities > Disk Utility) and select View > Show All Devices.",
+          "Select the volume or container and click First Aid > Run.",
+          "If repairing the startup disk reports issues, boot into macOS Recovery and run First Aid there."
+        ],
+        checklist: [
+          "Backed up critical files before disk repair",
+          "Showed All Devices in Disk Utility",
+          "Ran First Aid on volume, container, and physical disk",
+          "Rebooted normally after completion"
+        ],
+        snippets: [
+          {
+            label: "Verify APFS Volume via Terminal",
+            code: "diskutil list\ndiskutil verifyVolume /"
+          }
+        ],
+        faqs: [
+          { q: "What if First Aid says the disk needs to be repaired from Recovery?", a: "Restart your Mac while holding the Power button (Apple Silicon) or Command + R (Intel) to open macOS Recovery and run First Aid." }
+        ]
+      },
+      {
+        id: 12,
+        title: "Fix iCloud Drive Not Syncing or Stuck Uploading on Mac",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Unstick iCloud Drive file sync, resolve duplicate conflict copies, and check Apple ID / storage status.",
+        steps: [
+          "Verify your Apple ID sign-in status and available iCloud storage in System Settings.",
+          "Ensure 'Optimize Mac Storage' or Desktop & Documents sync matches what you expect.",
+          "Restart the bird (iCloud daemon) process in Terminal if files remain stuck in syncing state.",
+          "Check file names for invalid characters or locked files preventing upload."
+        ],
+        checklist: [
+          "Confirmed active internet connection and iCloud storage space",
+          "Checked System Settings > Apple ID > iCloud Drive",
+          "Restarted iCloud sync daemon if stuck",
+          "Verified file isn't open or locked by another app"
+        ],
+        snippets: [
+          {
+            label: "Restart iCloud Sync Daemon (Terminal)",
+            code: "killall bird\nkillall cloudd"
+          }
+        ],
+        faqs: [
+          { q: "Why does iCloud Drive show a cloud icon with a dashed outline?", a: "It means the file is queued or waiting for sync/download completion; restarting bird often kicks off stalled transfers." }
+        ]
+      },
+      {
+        id: 13,
+        title: "Fix macOS Spotlight Search Not Finding Files or Apps",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Beginner",
+        timeToFix: "8 min",
+        summary: "Rebuild a corrupted Spotlight metadata index so searches return apps, documents, and emails quickly.",
+        steps: [
+          "Open System Settings > Siri & Spotlight and verify relevant categories (Applications, Documents, etc.) are enabled.",
+          "If results are missing or stale, re-index the startup volume using mdutil in Terminal.",
+          "Allow Spotlight a few minutes in the background to rebuild the index.",
+          "Test searching for a known app or file name."
+        ],
+        checklist: [
+          "Checked Spotlight search categories in System Settings",
+          "Confirmed drive is not listed under Privacy exclusions",
+          "Triggered Spotlight index rebuild",
+          "Waited for initial indexing pass to settle"
+        ],
+        snippets: [
+          {
+            label: "Rebuild Spotlight Index (Terminal)",
+            code: "sudo mdutil -E /\nsudo mdutil -i on /"
+          }
+        ],
+        faqs: [
+          { q: "Does rebuilding the Spotlight index delete any files?", a: "No. It only recreates the search index database." }
+        ]
+      },
+      {
+        id: 14,
+        title: "Fix macOS Kernel Panic & Unexpected Reboots",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Intermediate",
+        timeToFix: "12 min",
+        summary: "Diagnose crash reports, faulty USB hubs/docks, or kernel extensions causing unexpected Mac restarts.",
+        steps: [
+          "Unplug non-essential USB hubs, external drives, and peripherals to test if an accessory triggers panics.",
+          "Open Console (Applications > Utilities > Console) and inspect Crash Reports / Panic Reports for offending drivers or extensions.",
+          "Update macOS and third-party apps that install kernel or system extensions.",
+          "Test in Safe Mode to isolate third-party startup items."
+        ],
+        checklist: [
+          "Disconnected external docks/peripherals during testing",
+          "Reviewed panic logs in Console",
+          "Updated macOS and third-party software",
+          "Checked if issue happens in Safe Mode"
+        ],
+        snippets: [
+          {
+            label: "List Recent Panic Logs via Terminal",
+            code: "ls -lt /Library/Logs/DiagnosticReports/*panic* 2>/dev/null | head -n 5"
+          }
+        ],
+        faqs: [
+          { q: "What usually causes kernel panics on modern Macs?", a: "Outdated third-party system extensions, buggy USB/Thunderbolt docks, or severe software/hardware faults." }
+        ]
+      },
+      {
+        id: 15,
+        title: "Fix Windows Bluetooth Missing, Not Connecting, or Dropping",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Recover a missing Bluetooth toggle, clear paired device glitches, and stop audio/mouse dropouts.",
+        steps: [
+          "Check Settings > Bluetooth & devices to see if Bluetooth is turned off or missing.",
+          "Restart the Bluetooth Support Service (bthserv) in Services or PowerShell.",
+          "Remove and re-pair the problematic device if it connects without audio or input.",
+          "Keep USB 3.0 hubs/cables separated from 2.4 GHz wireless receivers to reduce interference."
+        ],
+        checklist: [
+          "Checked Bluetooth toggle and Airplane Mode",
+          "Restarted Bluetooth Support Service",
+          "Re-paired device after removing old entry",
+          "Checked for Bluetooth driver updates in Device Manager"
+        ],
+        snippets: [
+          {
+            label: "Restart Bluetooth Service (PowerShell Admin)",
+            code: "Restart-Service -Name \"bthserv\" -Force"
+          }
+        ],
+        faqs: [
+          { q: "Why does the Bluetooth toggle completely vanish from Windows?", a: "A driver crash or power-saving state on the wireless card can drop the radio until a restart or driver refresh." }
+        ]
+      },
+      {
+        id: 16,
+        title: "Fix Windows File Explorer Crashing or Hanging on Folders",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Stop File Explorer from freezing when opening media, network, or large folders.",
+        steps: [
+          "Restart explorer.exe from Task Manager or Command Prompt.",
+          "Clear corrupted thumbnail cache files that can stall folder previews.",
+          "Change folder view from Extra large/Medium icons to Details or List if video/image thumbnails hang.",
+          "Check for third-party context-menu shell extensions added by cloud or archive tools."
+        ],
+        checklist: [
+          "Restarted Windows Explorer process",
+          "Cleared thumbnail cache",
+          "Tested opening the folder in Details view",
+          "Checked recent software installs that added right-click menus"
+        ],
+        snippets: [
+          {
+            label: "Restart File Explorer (CMD)",
+            code: "taskkill /f /im explorer.exe\nstart explorer.exe"
+          }
+        ],
+        faqs: [
+          { q: "Why does File Explorer freeze specifically inside Downloads or Videos?", a: "Corrupted media files or slow thumbnail/metadata extractors often hang Explorer when rendering previews." }
+        ]
+      },
+      {
+        id: 17,
+        title: "Fix Windows Activation Error 0xC004F074 or Unactivated Status",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Troubleshoot Windows activation errors tied to KMS reachability, time drift, or hardware changes.",
+        steps: [
+          "Confirm your system clock and network connection are accurate.",
+          "Open Settings > System > Activation and run the Activation Troubleshooter.",
+          "If you changed your motherboard or signed in with a linked Microsoft account, use 'I changed hardware on this device recently'.",
+          "Inspect current licensing status using slmgr /dlv in Command Prompt."
+        ],
+        checklist: [
+          "Verified accurate date/time and active internet",
+          "Ran Windows Activation Troubleshooter",
+          "Checked digital license link to Microsoft account",
+          "Confirmed edition matches purchased product key/license"
+        ],
+        snippets: [
+          {
+            label: "Check Windows License Status (CMD)",
+            code: "slmgr /dli\nslmgr /xpr"
+          }
+        ],
+        faqs: [
+          { q: "What does error 0xC004F074 mean?", a: "It typically indicates the activation server could not be reached or KMS validation failed on the current network." }
+        ]
+      },
+      {
+        id: 18,
+        title: "Fix macOS AirDrop Not Showing Devices or Failing Transfers",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Make nearby iPhones, iPads, and Macs visible in AirDrop and prevent transfer stalls.",
+        steps: [
+          "Enable both Wi-Fi and Bluetooth on both devices (even if not connected to a Wi-Fi router).",
+          "In Finder > AirDrop, set 'Allow me to be discovered by' to Contacts Only or Everyone for 10 Minutes.",
+          "Turn off Personal Hotspot on iPhone/iPad while transferring via AirDrop.",
+          "Toggle Wi-Fi and Bluetooth off and back on if discovery still fails."
+        ],
+        checklist: [
+          "Wi-Fi and Bluetooth enabled on both devices",
+          "Personal Hotspot turned off",
+          "Discovery set to Contacts Only (with Apple IDs) or Everyone",
+          "Devices within ~30 ft (9 m) without interfering obstacles"
+        ],
+        snippets: [
+          {
+            label: "Check AirDrop / Wi-Fi Power State (Terminal)",
+            code: "networksetup -getairportpower en0\nblueutil -p 2>/dev/null || system_profiler SPBluetoothDataType | head -n 15"
+          }
+        ],
+        faqs: [
+          { q: "Why does Contacts Only sometimes fail between two Apple devices?", a: "Contacts Only requires both users to have each other's Apple ID email or phone number saved in Contacts." }
+        ]
+      },
+      {
+        id: 19,
+        title: "Fix Windows High RAM Usage or Memory Leaks",
+        category: "Windows & Mac Errors",
+        platform: "Windows",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Pinpoint memory-hungry browser tabs, background apps, or driver pools eating up RAM.",
+        steps: [
+          "Open Task Manager > Performance > Memory to see In Use, Committed, and Cached memory.",
+          "Close unused browser tabs or enable tab sleeping/discarding in your browser.",
+          "Check for apps with steadily climbing memory over hours of uptime and restart them.",
+          "Ensure Windows page file (Virtual Memory) is set to System managed."
+        ],
+        checklist: [
+          "Checked top memory consumers in Task Manager",
+          "Closed heavy unused tabs or apps",
+          "Confirmed Virtual Memory is system-managed",
+          "Rebooted if uptime has been several days without restart"
+        ],
+        snippets: [
+          {
+            label: "Top 10 Memory Processes (PowerShell)",
+            code: "Get-Process | Sort-Object WorkingSet64 -Descending | Select-Object -First 10 Name, @{N='MB';E={[math]::Round($_.WorkingSet64/1MB,1)}}"
+          }
+        ],
+        faqs: [
+          { q: "Is cached memory ('Standby') bad?", a: "No. Windows caches frequently used files in standby RAM and frees it immediately when an application needs memory." }
+        ]
+      },
+      {
+        id: 20,
+        title: "Fix macOS Time Machine Backup Stuck or Failing",
+        category: "Windows & Mac Errors",
+        platform: "macOS",
+        difficulty: "Intermediate",
+        timeToFix: "8 min",
+        summary: "Resolve stalled Time Machine backups, APFS snapshot locks, and network/external backup errors.",
+        steps: [
+          "Check that the backup drive is connected, mounted, and has sufficient free space.",
+          "Inspect recent Time Machine log entries in Terminal using log show.",
+          "Restart backupd or eject and reconnect the backup drive if a snapshot is stuck.",
+          "Run First Aid on the backup volume in Disk Utility if errors persist."
+        ],
+        checklist: [
+          "Verified backup drive connection and free space",
+          "Checked macOS wasn't sleeping mid-backup",
+          "Inspected backup status and logs",
+          "Verified backup disk health in Disk Utility"
+        ],
+        snippets: [
+          {
+            label: "Check Time Machine Status & Recent Logs (Terminal)",
+            code: "tmutil status\nlog show --predicate 'subsystem == \"com.apple.TimeMachine\"' --last 30m --style compact"
+          }
+        ],
+        faqs: [
+          { q: "Why does the first Time Machine backup take so long?", a: "The initial backup copies your full eligible dataset and builds local/destination snapshots; subsequent incremental backups are much faster." }
+        ]
+      },
+
+      // ---------------- EXCEL & GOOGLE SHEETS (21-40) ----------------
+      {
+        id: 21,
+        title: "XLOOKUP vs. INDEX/MATCH & Fixing #N/A Lookup Errors",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Replace brittle VLOOKUPs with XLOOKUP or INDEX/MATCH and eliminate #N/A mismatches from spaces or number formatting.",
+        steps: [
+          "Use XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found]) for cleaner left-or-right lookups.",
+          "Wrap lookups in IFERROR(..., \"Not Found\") so missing keys display clean labels instead of #N/A.",
+          "Clean hidden spaces using TRIM and convert text-stored numbers with VALUE or NUMBERVALUE.",
+          "Use INDEX/MATCH if sharing workbooks with older Excel versions that lack XLOOKUP."
+        ],
+        checklist: [
+          "Checked lookup column is the first column only if using VLOOKUP",
+          "Stripped leading/trailing spaces with TRIM",
+          "Matched number vs. text data types",
+          "Added clean fallback text for missing matches"
+        ],
+        snippets: [
+          {
+            label: "XLOOKUP with Fallback",
+            code: "=XLOOKUP(A2, LookupSheet!$A$2:$A$500, LookupSheet!$C$2:$C$500, \"Not Found\", 0)"
+          },
+          {
+            label: "Classic INDEX / MATCH Fallback",
+            code: "=IFERROR(INDEX(C$2:C$500, MATCH(TRIM(A2), A$2:A$500, 0)), \"Not Found\")"
+          }
+        ],
+        faqs: [
+          { q: "Why does XLOOKUP return #N/A even when the value looks identical?", a: "Trailing spaces, non-breaking spaces (CHAR(160)), or numbers stored as text are the most common culprits." }
+        ]
+      },
+      {
+        id: 22,
+        title: "Google Sheets QUERY & Excel FILTER Dynamic Row Extraction",
+        category: "Excel & Google Sheets",
+        platform: "Google Sheets",
+        difficulty: "Intermediate",
+        timeToFix: "6 min",
+        summary: "Filter, sort, and aggregate rows dynamically using Google Sheets QUERY and Excel 365 FILTER.",
+        steps: [
+          "Confirm your output range has empty cells below and to the right so dynamic arrays can spill cleanly.",
+          "Write a Google Sheets QUERY using SQL-like SELECT, WHERE, ORDER BY, and label clauses.",
+          "Use Excel FILTER with boolean conditions multiplied (*) for AND logic or added (+) for OR logic.",
+          "Include an empty-result fallback message so zero matches don't show raw errors."
+        ],
+        checklist: [
+          "Ensured destination spill cells are clear",
+          "Matched column letters/ranges accurately",
+          "Wrapped text strings in single quotes inside QUERY",
+          "Tested zero-match condition"
+        ],
+        snippets: [
+          {
+            label: "Google Sheets QUERY Example",
+            code: "=QUERY(A1:E200, \"SELECT A, C, E WHERE D > 100 AND B = 'Active' ORDER BY E DESC\", 1)"
+          },
+          {
+            label: "Excel 365 FILTER Example",
+            code: "=FILTER(A2:E200, (D2:D200>100)*(B2:B200=\"Active\"), \"No matching rows\")"
+          }
+        ],
+        faqs: [
+          { q: "Can I reference a cell value inside Google Sheets QUERY?", a: "Yes—concatenate it into the query string, such as \"SELECT A, B WHERE C = '\" & G1 & \"'\"" }
+        ]
+      },
+      {
+        id: 23,
+        title: "Fix #REF!, #VALUE!, #SPILL!, and #DIV/0! Formula Errors",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Quickly diagnose and prevent the four most common spreadsheet formula errors using defensive wrappers.",
+        steps: [
+          "Fix #DIV/0! by guarding denominators with IF(B2=0, 0, A2/B2) or IFERROR.",
+          "Fix #VALUE! by checking for text inside arithmetic cells or mismatched array sizes.",
+          "Fix #REF! caused by deleting referenced columns/sheets or invalid range references.",
+          "Fix #SPILL! in Excel by clearing any text, space, or formatting blocking the dynamic output range."
+        ],
+        checklist: [
+          "Guarded division denominators against zero or blank cells",
+          "Verified referenced cells contain numeric values when doing math",
+          "Checked for stray spaces in spill range cells",
+          "Confirmed no deleted columns broke references"
+        ],
+        snippets: [
+          {
+            label: "Safe Division Formula",
+            code: "=IFERROR(A2/NULLIF(B2, 0), 0)"
+          },
+          {
+            label: "Defensive Calculation Wrapper",
+            code: "=IFERROR(SUM(C2:E2)*F2, \"Check Inputs\")"
+          }
+        ],
+        faqs: [
+          { q: "Why does a formula show #SPILL! when the cell below looks empty?", a: "A cell in the spill path might contain a space character, an old format, or be part of a merged cell." }
+        ]
+      },
+      {
+        id: 24,
+        title: "SUMIFS & COUNTIFS with Multiple Criteria and Date Ranges",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Sum or count rows across multiple conditions and start/end dates without array formula complexity.",
+        steps: [
+          "Ensure every criteria range in SUMIFS/COUNTIFS has the exact same number of rows as the sum range.",
+          "Concatenate comparison operators (\">=\", \"<=\") with cell references using the ampersand (&).",
+          "Verify dates are true date serial numbers rather than text strings.",
+          "Test each condition individually if the combined total returns 0 unexpectedly."
+        ],
+        checklist: [
+          "All ranges share identical row dimensions",
+          "Comparison operators joined with & to date/number cells",
+          "Dates formatted as real dates, not text",
+          "Absolute ($) locks applied before dragging formulas"
+        ],
+        snippets: [
+          {
+            label: "SUMIFS Between Start & End Dates",
+            code: "=SUMIFS($D$2:$D$500, $A$2:$A$500, $G$2, $B$2:$B$500, \">=\"&$H$2, $B$2:$B$500, \"<=\"&$I$2)"
+          },
+          {
+            label: "COUNTIFS Multi-Condition Count",
+            code: "=COUNTIFS($A$2:$A$500, \"Paid\", $C$2:$C$500, \">500\")"
+          }
+        ],
+        faqs: [
+          { q: "Why does COUNTIFS return 0 for a date range?", a: "Often the dates in the column are stored as text, or a timestamp component pushes values past the end date." }
+        ]
+      },
+      {
+        id: 25,
+        title: "Fix #NAME? Error & Unrecognized Function Names",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Resolve #NAME? caused by typos, unquoted text strings, regional formula separators, or unsupported functions.",
+        steps: [
+          "Check function spelling and ensure literal text strings inside formulas are wrapped in double quotes (\"...\").",
+          "Confirm the function is supported in your spreadsheet version (for example, XLOOKUP or FILTER).",
+          "Check regional locale settings if your spreadsheet expects semicolons (;) instead of commas (,).",
+          "Verify named ranges exist and haven't been mistyped."
+        ],
+        checklist: [
+          "Checked function name spelling",
+          "Wrapped literal text in double quotes",
+          "Verified function availability in current Excel/Sheets version",
+          "Checked named ranges in Name Manager"
+        ],
+        snippets: [
+          {
+            label: "Properly Quoted Text Condition",
+            code: "=COUNTIF(A2:A100, \"Completed\")"
+          }
+        ],
+        faqs: [
+          { q: "Why does a Google Sheets formula give #NAME? when pasted into Excel?", a: "Google Sheets-specific functions like QUERY or SPLIT are not native Excel functions." }
+        ]
+      },
+      {
+        id: 26,
+        title: "Find and Fix Circular References in Spreadsheets",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Intermediate",
+        timeToFix: "6 min",
+        summary: "Track down formulas that indirectly reference their own cell and break dependency loops cleanly.",
+        steps: [
+          "In Excel, go to Formulas > Error Checking > Circular References to see the exact cell path.",
+          "Trace precedent and dependent cells to find where a total feeds back into one of its inputs.",
+          "Move summary totals outside the summed range (e.g., place totals above or below, never inside).",
+          "Only enable iterative calculation intentionally if you are modeling a true converging loop."
+        ],
+        checklist: [
+          "Located the exact cell reporting a circular reference",
+          "Moved summary cells out of their own input range",
+          "Verified iterative calculation is off unless intentionally used",
+          "Confirmed calculation mode is set to Automatic"
+        ],
+        snippets: [
+          {
+            label: "Safe Subtotal Above Data Table",
+            code: "=SUBTOTAL(9, C6:C500)"
+          }
+        ],
+        faqs: [
+          { q: "Why can a circular reference happen across two different tabs?", a: "Sheet A's cell can reference Sheet B, which in turn references back to Sheet A's original cell." }
+        ]
+      },
+      {
+        id: 27,
+        title: "Convert Dates Stored as Text into Real Dates",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Fix sorting, month grouping, and date math when imported CSV dates behave like plain text.",
+        steps: [
+          "Check if dates left-align by default or fail when referenced by MONTH() or YEAR().",
+          "Use DATEVALUE or a text-parsing formula to convert strings into real date serial numbers.",
+          "Apply a consistent Date number format (such as YYYY-MM-DD or MM/DD/YYYY).",
+          "Use Text to Columns (Delimited > Date) in Excel for fast in-place conversion of a single column."
+        ],
+        checklist: [
+          "Confirmed whether values are text strings or serial dates",
+          "Parsed unambiguous date parts (day/month/year)",
+          "Applied a clean Date display format",
+          "Tested MONTH() or date subtraction on converted cells"
+        ],
+        snippets: [
+          {
+            label: "Convert ISO/Standard Date String",
+            code: "=IFERROR(DATEVALUE(A2), A2)"
+          },
+          {
+            label: "Build Date from Year, Month, Day Parts",
+            code: "=DATE(VALUE(LEFT(A2,4)), VALUE(MID(A2,6,2)), VALUE(RIGHT(A2,2)))"
+          }
+        ],
+        faqs: [
+          { q: "Why do DD/MM/YYYY and MM/DD/YYYY dates sometimes swap month and day?", a: "Ambiguous numeric dates depend on locale; parsing explicit year, month, and day segments avoids locale ambiguity." }
+        ]
+      },
+      {
+        id: 28,
+        title: "Two-Way & Multi-Criteria Lookup with INDEX / MATCH",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Intermediate",
+        timeToFix: "6 min",
+        summary: "Look up values across both rows and columns or match on two combined keys reliably.",
+        steps: [
+          "Use two MATCH calls inside INDEX to intersect a row match and a column match.",
+          "For multi-criteria row lookups, either use XLOOKUP with concatenated keys or INDEX/MATCH.",
+          "Lock ranges with $ signs so formulas copy across rows and columns without shifting.",
+          "Wrap in IFERROR to handle missing combinations gracefully."
+        ],
+        checklist: [
+          "Locked row and column ranges appropriately with $",
+          "Set match_type to 0 for exact matches",
+          "Tested edge cases where row or column key is missing",
+          "Verified zero-based vs. one-based index offsets"
+        ],
+        snippets: [
+          {
+            label: "Two-Way Row + Column INDEX/MATCH",
+            code: "=IFERROR(INDEX($B$2:$F$20, MATCH($I$2, $A$2:$A$20, 0), MATCH($J$1, $B$1:$F$1, 0)), \"N/A\")"
+          }
+        ],
+        faqs: [
+          { q: "Why is INDEX/MATCH preferred over VLOOKUP for wide tables?", a: "It doesn't break when columns are inserted and can look up to the left or across a matrix." }
+        ]
+      },
+      {
+        id: 29,
+        title: "Extract Unique Values & Remove Duplicates Dynamically",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Generate dynamic lists of unique items or deduplicate records cleanly in Excel and Google Sheets.",
+        steps: [
+          "Use UNIQUE(range) in Google Sheets or Excel 365 to output a live list of distinct entries.",
+          "Combine UNIQUE with SORT to alphabetize or order extracted values automatically.",
+          "Use Data > Remove Duplicates when you want to permanently delete duplicate rows in place.",
+          "Trim whitespace first so 'Sales' and 'Sales ' aren't treated as two separate items."
+        ],
+        checklist: [
+          "Trimmed extra spaces before deduplicating",
+          "Checked whether a dynamic formula or static cleanup is needed",
+          "Left room below formula for dynamic list expansion",
+          "Backed up raw data before permanent row deletion"
+        ],
+        snippets: [
+          {
+            label: "Sorted Unique List",
+            code: "=SORT(UNIQUE(FILTER(A2:A500, A2:A500<>\"\")))"
+          }
+        ],
+        faqs: [
+          { q: "Does UNIQUE update automatically when new rows are added?", a: "Yes, when your source range covers future rows or uses a dynamic table/range." }
+        ]
+      },
+      {
+        id: 30,
+        title: "Split, Extract, and Combine Text in Excel & Google Sheets",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Split full names, extract domains or substrings, and join text cleanly with delimiters.",
+        steps: [
+          "Use TEXTSPLIT in Excel 365 or SPLIT in Google Sheets to separate text by a delimiter like a comma or space.",
+          "Use TEXTBEFORE and TEXTAFTER (or FIND/LEFT/RIGHT/MID) for targeted substring extraction.",
+          "Use TEXTJOIN with ignore_empty=TRUE to merge columns without double delimiters when a cell is blank.",
+          "Wrap results in TRIM to remove stray spaces around delimiters."
+        ],
+        checklist: [
+          "Checked actual delimiter character (comma, space, pipe, hyphen)",
+          "Handled blank cells cleanly with TEXTJOIN",
+          "Removed leading/trailing spaces",
+          "Tested rows with missing or extra delimiters"
+        ],
+        snippets: [
+          {
+            label: "Join Non-Blank Values with Comma",
+            code: "=TEXTJOIN(\", \", TRUE, B2:E2)"
+          },
+          {
+            label: "Extract Domain After @",
+            code: "=TEXTAFTER(A2, \"@\")"
+          }
+        ],
+        faqs: [
+          { q: "How do I avoid extra commas when joining cells with blank values?", a: "Use TEXTJOIN(\", \", TRUE, range) where the second argument (TRUE) skips empty cells." }
+        ]
+      },
+      {
+        id: 31,
+        title: "Calculate Age, Tenure, and Working Days (NETWORKDAYS)",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Compute exact years of service, age, and business days excluding weekends and holidays.",
+        steps: [
+          "Use DATEDIF(start_date, end_date, \"Y\") to calculate completed full years.",
+          "Use NETWORKDAYS(start_date, end_date, [holidays]) to count working days between two dates.",
+          "Pass a range of holiday dates as the third argument to exclude company or public holidays.",
+          "Ensure start and end cells contain valid dates."
+        ],
+        checklist: [
+          "Verified start date is earlier than or equal to end date",
+          "Listed holiday dates in a dedicated range",
+          "Formatted output cell as General or Number",
+          "Tested boundary dates on weekends"
+        ],
+        snippets: [
+          {
+            label: "Completed Years of Tenure",
+            code: "=DATEDIF(B2, TODAY(), \"Y\")"
+          },
+          {
+            label: "Business Days Excluding Holidays",
+            code: "=NETWORKDAYS(B2, C2, $H$2:$H$15)"
+          }
+        ],
+        faqs: [
+          { q: "Does NETWORKDAYS include both start and end dates?", a: "Yes, both start_date and end_date are inclusive when they fall on working days." }
+        ]
+      },
+      {
+        id: 32,
+        title: "Protect Formula Cells While Allowing Data Entry",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Prevent teammates from accidentally overwriting formulas while keeping input cells editable.",
+        steps: [
+          "Select the input cells that users should be allowed to edit and uncheck 'Locked' in Format Cells > Protection.",
+          "Keep formula cells locked (default in Excel).",
+          "Turn on Protect Sheet and choose which actions (like selecting unlocked cells) are permitted.",
+          "In Google Sheets, use Data > Protect sheets and ranges to lock formula ranges or specific cells."
+        ],
+        checklist: [
+          "Unlocked input cells before enabling sheet protection",
+          "Confirmed all formula cells remain locked",
+          "Tested entering values into allowed input cells",
+          "Stored any protection password safely"
+        ],
+        snippets: [
+          {
+            label: "Highlight Formula Cells Before Locking (Excel)",
+            code: "Home > Find & Select > Go To Special > Formulas"
+          }
+        ],
+        faqs: [
+          { q: "Why couldn't users type anywhere after I clicked Protect Sheet?", a: "In Excel, cells are locked by default; you must unlock editable input cells first before protecting the worksheet." }
+        ]
+      },
+      {
+        id: 33,
+        title: "Weighted Average & Tiered Commission Formulas",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Intermediate",
+        timeToFix: "5 min",
+        summary: "Calculate accurate weighted averages with SUMPRODUCT and clean tiered payouts without nested IFs.",
+        steps: [
+          "Use SUMPRODUCT(values, weights) / SUM(weights) for weighted averages or portfolio returns.",
+          "Ensure value and weight ranges have matching lengths and exclude non-numeric headers.",
+          "Use MAX/MIN or lookup tables for clean tiered bonus or commission calculations.",
+          "Guard against division by zero when total weight is 0."
+        ],
+        checklist: [
+          "Matched dimensions of value and weight ranges",
+          "Handled zero total weight safely",
+          "Verified percentages are entered as decimals (e.g., 0.15 or 15%)",
+          "Checked rounding rules for currency/scores"
+        ],
+        snippets: [
+          {
+            label: "Weighted Average Formula",
+            code: "=IFERROR(SUMPRODUCT(B2:B20, C2:C20)/SUM(C2:C20), 0)"
+          }
+        ],
+        faqs: [
+          { q: "Why shouldn't I use AVERAGE for scores with different weights?", a: "Simple AVERAGE treats every item equally; SUMPRODUCT divided by total weight accounts for importance or volume." }
+        ]
+      },
+      {
+        id: 34,
+        title: "Dynamic Running Totals & Moving Averages",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Build cumulative running balances and rolling N-period averages that copy cleanly down a column.",
+        steps: [
+          "Anchor the start of a running total with a mixed reference like $B$2:B2 so it expands as dragged down.",
+          "Use AVERAGE over a sliding window (such as last 7 rows) for rolling averages.",
+          "Use SUMIFS with date \"<=\" criteria when rows are not strictly chronological.",
+          "Format currency or percentage columns consistently."
+        ],
+        checklist: [
+          "Used mixed reference ($B$2:B2) for expanding range",
+          "Verified sort order matches running logic",
+          "Checked behavior on blank or new rows",
+          "Formatted totals clearly"
+        ],
+        snippets: [
+          {
+            label: "Expanding Running Total",
+            code: "=SUM($C$2:C2)"
+          },
+          {
+            label: "7-Row Rolling Average",
+            code: "=IF(ROW()>=8, AVERAGE(OFFSET(C2, -6, 0, 7, 1)), \"\")"
+          }
+        ],
+        faqs: [
+          { q: "How do I keep a running total clean on empty bottom rows?", a: "Wrap it in =IF(A2=\"\", \"\", SUM($C$2:C2)) so blank rows stay visually clean." }
+        ]
+      },
+      {
+        id: 35,
+        title: "Case-Insensitive vs. Case-Sensitive Matching & Cleanup",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Intermediate",
+        timeToFix: "5 min",
+        summary: "Distinguish uppercase vs. lowercase codes (like SKU IDs) using EXACT, FIND, and REGEXMATCH.",
+        steps: [
+          "Remember that standard functions like MATCH, XLOOKUP, and COUNTIF are case-insensitive.",
+          "Use EXACT(a, b) when case matters (for example, 'AB12' vs. 'ab12').",
+          "Use FIND (case-sensitive) rather than SEARCH (case-insensitive) when locating substrings.",
+          "Standardize text case with PROPER, UPPER, or LOWER when cleaning data."
+        ],
+        checklist: [
+          "Confirmed whether IDs/codes require case sensitivity",
+          "Used EXACT or FIND where case distinction matters",
+          "Normalized text casing where consistency is needed",
+          "Tested with mixed-case sample rows"
+        ],
+        snippets: [
+          {
+            label: "Exact Case-Sensitive Comparison",
+            code: "=EXACT(A2, B2)"
+          },
+          {
+            label: "Case-Sensitive Substring Check",
+            code: "=ISNUMBER(FIND(\"PRO\", A2))"
+          }
+        ],
+        faqs: [
+          { q: "What is the difference between FIND and SEARCH?", a: "FIND is case-sensitive and does not support wildcards; SEARCH is case-insensitive and supports wildcards." }
+        ]
+      },
+      {
+        id: 36,
+        title: "Google Sheets IMPORTRANGE & Permission Setup Fixes",
+        category: "Excel & Google Sheets",
+        platform: "Google Sheets",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Fix #REF! 'You need to connect these sheets' and range syntax issues when pulling data across spreadsheets.",
+        steps: [
+          "Verify the source spreadsheet URL is enclosed in double quotes and includes https://.",
+          "Include the exact sheet tab name and range (e.g., \"Orders!A1:F500\").",
+          "Hover over the #REF! cell and click 'Allow access' to authorize the cross-sheet connection.",
+          "Keep imported ranges reasonably sized so recalculations stay fast."
+        ],
+        checklist: [
+          "Verified full spreadsheet URL in quotes",
+          "Checked tab name spelling and range bounds",
+          "Clicked 'Allow access' prompt on first connection",
+          "Avoided importing excessive blank rows"
+        ],
+        snippets: [
+          {
+            label: "IMPORTRANGE Syntax",
+            code: "=IMPORTRANGE(\"https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit\", \"Data!A1:E200\")"
+          }
+        ],
+        faqs: [
+          { q: "Why does IMPORTRANGE still show #REF! after clicking Allow access?", a: "Check that the tab name matches exactly (including spaces) and that the range doesn't exceed the source sheet's row/column count." }
+        ]
+      },
+      {
+        id: 37,
+        title: "Google Sheets ARRAYFORMULA for Whole-Column Calculations",
+        category: "Excel & Google Sheets",
+        platform: "Google Sheets",
+        difficulty: "Intermediate",
+        timeToFix: "5 min",
+        summary: "Apply a single formula across an entire column in Google Sheets without dragging down hundreds of rows.",
+        steps: [
+          "Wrap compatible row-wise operations in ARRAYFORMULA(...) at the top of your output column.",
+          "Guard blank rows with IF(A2:A=\"\", , ...) so empty rows don't produce default zeros or errors.",
+          "Ensure all cells below the formula are empty so the array can expand freely.",
+          "Avoid functions inside ARRAYFORMULA that don't natively array-expand without helper logic."
+        ],
+        checklist: [
+          "Cleared all cells below the formula cell",
+          "Guarded empty rows with IF condition",
+          "Matched start and end rows across referenced ranges",
+          "Verified result when new rows are appended"
+        ],
+        snippets: [
+          {
+            label: "ARRAYFORMULA Skipping Blank Rows",
+            code: "=ARRAYFORMULA(IF(A2:A=\"\", , B2:B * C2:C))"
+          }
+        ],
+        faqs: [
+          { q: "Why does ARRAYFORMULA show #REF! 'Array result was not expanded'?", a: "There is text, a value, or another formula in one of the cells below where the array needs to output." }
+        ]
+      },
+      {
+        id: 38,
+        title: "Conditional Formatting with Custom Formulas",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Intermediate",
+        timeToFix: "5 min",
+        summary: "Highlight entire rows based on status, overdue dates, or threshold values using formula rules.",
+        steps: [
+          "Select the full row range you want formatted (for example, A2:F100), keeping A2 as the active top-left cell.",
+          "Choose 'Use a formula to determine which cells to format' (Excel) or 'Custom formula is' (Google Sheets).",
+          "Lock the condition column with $ (such as $E2=\"Overdue\") while leaving the row number relative (2).",
+          "Apply your fill/text style and verify across multiple rows."
+        ],
+        checklist: [
+          "Selected full target range starting at top-left active cell",
+          "Used $ on the column letter to evaluate whole rows",
+          "Kept row reference relative to active row",
+          "Checked rule order when multiple rules apply"
+        ],
+        snippets: [
+          {
+            label: "Highlight Row When Status in Col E Is Overdue",
+            code: "=$E2=\"Overdue\""
+          },
+          {
+            label: "Highlight Row When Date in Col D Is Past Today",
+            code: "=AND($D2<>\"\", $D2<TODAY(), $E2<>\"Done\")"
+          }
+        ],
+        faqs: [
+          { q: "Why did only one cell highlight instead of the whole row?", a: "Make sure you selected the entire row range (e.g., A2:F100) and put $ before the column letter ($E2)." }
+        ]
+      },
+      {
+        id: 39,
+        title: "Count Distinct / Unique Items with Conditions",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Intermediate",
+        timeToFix: "5 min",
+        summary: "Count how many unique customers, orders, or SKUs appear—overall or filtered by a condition.",
+        steps: [
+          "In Google Sheets, use COUNTUNIQUE or COUNTUNIQUEIFS directly.",
+          "In Excel 365, combine COUNTA and UNIQUE over filtered values.",
+          "Exclude blank cells so empty rows aren't counted as a distinct value.",
+          "Verify results on a small sample set before trusting large reports."
+        ],
+        checklist: [
+          "Excluded blank entries from the distinct count",
+          "Applied filter condition if counting conditional uniques",
+          "Checked for trailing spaces creating accidental duplicates",
+          "Verified against a small manual sample"
+        ],
+        snippets: [
+          {
+            label: "Google Sheets Conditional Unique Count",
+            code: "=COUNTUNIQUEIFS(B2:B500, D2:D500, \"Closed Won\")"
+          },
+          {
+            label: "Excel 365 Unique Count of Non-Blanks",
+            code: "=COUNTA(UNIQUE(FILTER(B2:B500, B2:B500<>\"\")))"
+          }
+        ],
+        faqs: [
+          { q: "Does COUNTIF count unique items?", a: "No—COUNTIF counts total matching occurrences, not how many distinct values exist." }
+        ]
+      },
+      {
+        id: 40,
+        title: "Percentage Change, Variance, and Growth Rate Formulas",
+        category: "Excel & Google Sheets",
+        platform: "Excel",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Compute period-over-period growth and budget variance accurately without zero-division errors.",
+        steps: [
+          "Use (New - Old) / ABS(Old) or (Actual - Target) / Target for percentage change/variance.",
+          "Guard against prior/target values of 0 or blank using IFERROR or an explicit IF check.",
+          "Format the output cell as Percentage (e.g., 0.0%).",
+          "Double-check sign conventions so favorable vs. unfavorable variance is unambiguous."
+        ],
+        checklist: [
+          "Checked prior/baseline value is not zero or blank",
+          "Formatted cell as Percentage",
+          "Verified sign direction (positive vs. negative)",
+          "Tested edge cases with zero baseline"
+        ],
+        snippets: [
+          {
+            label: "Safe Percentage Change Formula",
+            code: "=IFERROR((C2-B2)/ABS(B2), 0)"
+          }
+        ],
+        faqs: [
+          { q: "Why use ABS(Old) in the denominator?", a: "Using ABS(Old) keeps the sign intuitive when comparing negative to positive numbers (such as losses turning into profit)." }
+        ]
+      },
+
+      // ---------------- SOFTWARE & DEV FIXES (41-60) ----------------
+      {
+        id: 41,
+        title: "Resolve Git Merge Conflicts & Detached HEAD Safely",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Intermediate",
+        timeToFix: "7 min",
+        summary: "Cleanly resolve <<<<<<< HEAD merge conflict markers and recover commits made on a detached HEAD.",
+        steps: [
+          "Run git status to list every file currently in a conflicted or unmerged state.",
+          "Open conflicted files, resolve the <<<<<<<, =======, and >>>>>>> blocks, and save.",
+          "Stage resolved files with git add and complete the merge with git commit.",
+          "If on a detached HEAD with local commits, create a branch at your current commit before switching branches."
+        ],
+        checklist: [
+          "Checked git status for all conflicted files",
+          "Removed all conflict marker lines (<<<, ===, >>>)",
+          "Ran tests or build checks after merging",
+          "Preserved any detached HEAD commits on a branch"
+        ],
+        snippets: [
+          {
+            label: "Complete Merge & Save Detached HEAD Work",
+            code: "git status\ngit add .\ngit commit -m \"Resolve merge conflicts\"\n\n# If on detached HEAD and want to keep current commit:\ngit checkout -b fix/recovered-work"
+          }
+        ],
+        faqs: [
+          { q: "Can I abort a messy merge and start over?", a: "Yes—run git merge --abort to return to the state before the merge began." }
+        ]
+      },
+      {
+        id: 42,
+        title: "Fix Docker 'Port Is Already Allocated' & Daemon Errors",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Free occupied host ports, restart stuck containers, and verify Docker daemon connectivity.",
+        steps: [
+          "Confirm Docker Desktop or the dockerd service is running.",
+          "Find which container or host process is binding the conflicting port (such as 80, 3000, or 5432).",
+          "Stop the conflicting container or map a different host port in your run/compose config.",
+          "Prune stopped containers or unused networks if stale bindings remain."
+        ],
+        checklist: [
+          "Confirmed Docker daemon is running",
+          "Identified process using the conflicting port",
+          "Remapped host port or stopped conflicting service",
+          "Verified container health with docker ps"
+        ],
+        snippets: [
+          {
+            label: "Inspect Containers & Port Mappings",
+            code: "docker ps -a\ndocker compose up -d --remove-orphans"
+          }
+        ],
+        faqs: [
+          { q: "How do I map container port 80 to host port 8080?", a: "Use -p 8080:80 in docker run or \"8080:80\" under ports in docker-compose." }
+        ]
+      },
+      {
+        id: 43,
+        title: "Fix CORS Errors in Browser Fetch / API Requests",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Intermediate",
+        timeToFix: "8 min",
+        summary: "Understand why browsers block cross-origin requests and configure proper Access-Control-Allow-* headers on the server.",
+        steps: [
+          "Remember CORS is enforced by the browser—configure response headers on the API server, not by guessing client headers.",
+          "Return Access-Control-Allow-Origin matching your exact frontend origin (or * only when not using credentials).",
+          "Handle HTTP OPTIONS preflight requests with status 204 and appropriate allow-methods / allow-headers.",
+          "Verify whether the failure is truly CORS or a network/TLS/500 error masquerading in console logs."
+        ],
+        checklist: [
+          "Verified exact frontend origin (scheme + host + port)",
+          "Configured Access-Control-Allow-Origin on backend",
+          "Allowed custom headers and methods for preflight OPTIONS",
+          "Checked Network tab response headers"
+        ],
+        snippets: [
+          {
+            label: "Express CORS Header Middleware Example",
+            code: "app.use((req, res, next) => {\n  res.setHeader(\"Access-Control-Allow-Origin\", \"https://your-site.example\");\n  res.setHeader(\"Access-Control-Allow-Methods\", \"GET,POST,PUT,DELETE,OPTIONS\");\n  res.setHeader(\"Access-Control-Allow-Headers\", \"Content-Type, Authorization\");\n  if (req.method === \"OPTIONS\") return res.sendStatus(204);\n  next();\n});"
+          }
+        ],
+        faqs: [
+          { q: "Why does curl or Postman succeed when the browser fails with a CORS error?", a: "Browsers enforce same-origin policy and preflight checks before exposing responses to frontend JavaScript; CLI tools don't enforce browser CORS." }
+        ]
+      },
+      {
+        id: 44,
+        title: "Fix Python ModuleNotFoundError & Virtual Environment Mismatches",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Fix 'No module named ...' when pip installs packages into a different Python interpreter than the one running your script.",
+        steps: [
+          "Activate your project virtual environment (.venv) before running commands.",
+          "Install packages using python -m pip install so pip targets the exact active interpreter.",
+          "Check your IDE/editor interpreter selection if running scripts from an editor.",
+          "Verify installed packages with python -m pip list."
+        ],
+        checklist: [
+          "Activated virtual environment (.venv)",
+          "Used python -m pip instead of ambiguous global pip",
+          "Checked working directory and module import path",
+          "Verified package is listed in active environment"
+        ],
+        snippets: [
+          {
+            label: "Create, Activate & Install with python -m pip",
+            code: "python3 -m venv .venv\nsource .venv/bin/activate\npython -m pip install --upgrade pip\npython -m pip install requests"
+          }
+        ],
+        faqs: [
+          { q: "Why did pip say 'Requirement already satisfied' yet Python still says ModuleNotFoundError?", a: "pip and python were likely pointing to two different Python installations or virtual environments." }
+        ]
+      },
+      {
+        id: 45,
+        title: "Fix Node.js / npm EACCES, Cache, and Dependency Conflicts",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Resolve npm cache corruption, lockfile mismatches, and permission errors cleanly.",
+        steps: [
+          "Avoid using sudo npm install—fix permissions or use a Node version manager (like nvm) instead.",
+          "Run npm cache verify to check local cache integrity.",
+          "If node_modules is corrupted, remove node_modules and reinstall cleanly from package-lock.json.",
+          "Check Node.js version compatibility with your project engines."
+        ],
+        checklist: [
+          "Checked node -v and npm -v versions",
+          "Avoided sudo on global npm installs",
+          "Verified or cleared npm cache",
+          "Reinstalled dependencies cleanly"
+        ],
+        snippets: [
+          {
+            label: "Clean Reinstall & Cache Check",
+            code: "npm cache verify\nrm -rf node_modules\nnpm ci"
+          }
+        ],
+        faqs: [
+          { q: "What is the difference between npm install and npm ci?", a: "npm ci installs exact versions from package-lock.json cleanly and is ideal for reproducible builds and CI." }
+        ]
+      },
+      {
+        id: 46,
+        title: "Fix SSH 'Permission denied (publickey)' for GitHub / Servers",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Intermediate",
+        timeToFix: "6 min",
+        summary: "Troubleshoot SSH key authentication failures, agent issues, and strict file permission requirements.",
+        steps: [
+          "Confirm ~/.ssh directory permissions are 700 and private key permissions are 600.",
+          "Start ssh-agent and add your private key.",
+          "Confirm your public key (.pub) is added to your Git provider or server ~/.ssh/authorized_keys.",
+          "Test connection verbosity with ssh -T git@github.com or ssh -v user@host."
+        ],
+        checklist: [
+          "Set ~/.ssh to 700 and private key to 600",
+          "Loaded key into ssh-agent",
+          "Uploaded matching .pub key to remote account/server",
+          "Verified remote username and hostname"
+        ],
+        snippets: [
+          {
+            label: "Fix Permissions & Test SSH Connection",
+            code: "chmod 700 ~/.ssh\nchmod 600 ~/.ssh/id_ed25519\neval \"$(ssh-agent -s)\"\nssh-add ~/.ssh/id_ed25519\nssh -T git@github.com"
+          }
+        ],
+        faqs: [
+          { q: "Why does SSH ignore my key even though the file exists?", a: "OpenSSH rejects private keys whose file permissions are overly permissive (such as group/world readable)." }
+        ]
+      },
+      {
+        id: 47,
+        title: "Fix Browser High RAM Usage & Slow Tabs",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Cut memory bloat, stop heavy background extensions, and speed up sluggish browser sessions.",
+        steps: [
+          "Open the browser's built-in Task Manager (Shift + Esc in Chrome/Edge) to spot memory-heavy tabs or extensions.",
+          "Disable or remove unused extensions, especially heavy ad/overlay or coupon extensions.",
+          "Enable memory saver / tab discard features so idle background tabs release RAM.",
+          "Test in an Incognito/Private window (with extensions disabled) to isolate extension conflicts."
+        ],
+        checklist: [
+          "Checked browser Task Manager for top memory offenders",
+          "Tested in a private/incognito window",
+          "Disabled unneeded extensions",
+          "Updated browser to latest version"
+        ],
+        snippets: [
+          {
+            label: "Quick Browser Diagnostic Shortcuts",
+            code: "Shift + Esc   -> Open Browser Task Manager (Chrome/Edge)\nCtrl + Shift + T -> Reopen closed tab"
+          }
+        ],
+        faqs: [
+          { q: "Can browser extensions use more RAM than web pages?", a: "Yes—poorly optimized extensions run persistent background scripts across tabs and can consume significant memory." }
+        ]
+      },
+      {
+        id: 48,
+        title: "Fix Browser SSL / Certificate or Clock Date Errors",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Resolve 'Your connection is not private' or certificate warnings caused by system clock drift or captive portals.",
+        steps: [
+          "Check your computer's date and time first—an incorrect year or clock immediately invalidates TLS certificates.",
+          "If on hotel, airport, or public Wi-Fi, open a plain HTTP page to trigger the captive login portal.",
+          "Disable TLS-inspecting antivirus or VPN proxies temporarily to test if they are intercepting certificates.",
+          "Never bypass certificate warnings on banking or login pages."
+        ],
+        checklist: [
+          "Verified system date, time, and time zone are accurate",
+          "Completed captive Wi-Fi portal sign-in if applicable",
+          "Tested with VPN/proxy temporarily disabled",
+          "Confirmed site URL is spelled accurately"
+        ],
+        snippets: [
+          {
+            label: "Inspect TLS Certificate Chain via OpenSSL",
+            code: "openssl s_client -connect example.com:443 -servername example.com < /dev/null 2>/dev/null | head -n 20"
+          }
+        ],
+        faqs: [
+          { q: "Why does an incorrect system clock cause HTTPS errors?", a: "SSL/TLS certificates have strict valid-from and expiration dates checked against your device's clock." }
+        ]
+      },
+      {
+        id: 49,
+        title: "Fix PDF Font / Scaling / Blank Page Printing Issues",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Fix clipped margins, wrong page sizes (Letter vs. A4), or garbled fonts when viewing or printing PDFs.",
+        steps: [
+          "Check print scaling settings (Fit to printable area / Actual size) and paper size (Letter vs. A4).",
+          "If a PDF prints blank or garbled from a browser, download it and open it in a dedicated PDF viewer.",
+          "Choose 'Print as image' in advanced print options if a complex vector/font PDF fails to render on the printer.",
+          "Verify printer driver and paper tray selection."
+        ],
+        checklist: [
+          "Matched paper size (Letter vs. A4) to loaded tray",
+          "Checked scaling / margin settings in print preview",
+          "Tested opening PDF locally instead of browser preview",
+          "Tried 'Print as image' for stubborn font/raster issues"
+        ],
+        snippets: [
+          {
+            label: "Print Preview Shortcut",
+            code: "Ctrl + P (Windows/Linux)  |  Cmd + P (macOS)"
+          }
+        ],
+        faqs: [
+          { q: "Why do margins get cut off on the right or bottom edge?", a: "Uncheck 'Shrink to fit' or choose 'Fit to page' / 'Actual size' depending on whether the document exceeds printer margins." }
+        ]
+      },
+      {
+        id: 50,
+        title: "Fix Video Call Microphone, Camera, or Screen Share Issues",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Resolve muted mics, black camera feeds, and blocked screen sharing in Zoom, Teams, Meet, or Discord.",
+        steps: [
+          "Confirm OS privacy settings allow microphone, camera, and screen recording for your browser or meeting app.",
+          "Close other apps that might hold an exclusive lock on the webcam or audio interface.",
+          "Select the exact physical mic and camera in the meeting app's audio/video settings (avoid virtual cables unless intended).",
+          "On macOS, grant Screen Recording permission in System Settings > Privacy & Security and restart the app."
+        ],
+        checklist: [
+          "Allowed mic/camera/screen permissions in OS and browser",
+          "Closed competing apps using camera/mic",
+          "Selected right input/output device in call settings",
+          "Tested mic level meter before joining call"
+        ],
+        snippets: [
+          {
+            label: "Quick Audio/Video Troubleshooting Check",
+            code: "1. Check physical mute switch / lens cover\n2. Select exact mic & camera in app settings\n3. Restart app/browser after changing OS permissions"
+          }
+        ],
+        faqs: [
+          { q: "Why does screen sharing show a blank window on macOS?", a: "macOS requires Screen Recording permission granted to the browser or desktop app, followed by a restart of that app." }
+        ]
+      },
+      {
+        id: 51,
+        title: "Recover Unsaved Documents & Fix Office / Docs Freeze",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Recover unsaved drafts after a crash and prevent large documents or spreadsheets from freezing.",
+        steps: [
+          "Avoid saving over a crashed file before checking AutoRecover / Version History.",
+          "In Word/Excel, check File > Info > Manage Document / Recover Unsaved Workbooks.",
+          "In Google Docs/Sheets, open File > Version history > See version history to restore earlier states.",
+          "Break huge single documents or embedded high-res images into smaller sections to prevent lag."
+        ],
+        checklist: [
+          "Checked AutoRecover / Unsaved files folder",
+          "Checked cloud version history if applicable",
+          "Disabled heavy add-ins if app hangs on startup",
+          "Enabled cloud auto-save for future edits"
+        ],
+        snippets: [
+          {
+            label: "Start Word / Excel in Safe Mode (No Add-ins)",
+            code: "winword /safe\nexcel /safe"
+          }
+        ],
+        faqs: [
+          { q: "Can I recover a file that was closed without saving?", a: "If AutoRecover or cloud version history captured a snapshot, you can restore it from recent/unsaved recovery options." }
+        ]
+      },
+      {
+        id: 52,
+        title: "Fix VS Code Extensions, Language Server, or Terminal Lag",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Speed up VS Code and fix stuck language servers, indexing loops, or integrated terminal issues.",
+        steps: [
+          "Open Command Palette (Ctrl/Cmd + Shift + P) and run 'Developer: Show Running Extensions' to spot slow extensions.",
+          "Exclude large build/dependency folders (like node_modules, dist, .git, or build artifacts) from file watchers/search.",
+          "Restart the language server or reload the window when autocomplete or diagnostics stall.",
+          "Test with 'code --disable-extensions' to confirm whether an extension is causing the issue."
+        ],
+        checklist: [
+          "Checked Running Extensions for high CPU/activation time",
+          "Excluded heavy build/dependency folders in settings",
+          "Reloaded window or restarted language server",
+          "Verified integrated terminal shell path"
+        ],
+        snippets: [
+          {
+            label: "Launch VS Code Without Extensions",
+            code: "code --disable-extensions"
+          }
+        ],
+        faqs: [
+          { q: "Why does file search or CPU spike inside a large project?", a: "Large generated directories or unindexed monorepo folders can cause watchers and searchers to scan millions of files." }
+        ]
+      },
+      {
+        id: 53,
+        title: "Fix HTTP 401, 403, 404, and 500/502/504 API & Web Errors",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Intermediate",
+        timeToFix: "7 min",
+        summary: "Quickly distinguish client auth/route errors (401/403/404) from upstream/server failures (500/502/504).",
+        steps: [
+          "401 Unauthorized: Check missing, expired, or malformed Bearer token / API key.",
+          "403 Forbidden: Token is valid, but the account/role lacks permission or IP/CORS rules block access.",
+          "404 Not Found: Verify endpoint URL path, HTTP method, and API version prefix.",
+          "500 / 502 / 504: Inspect server logs, upstream service health, and timeout limits."
+        ],
+        checklist: [
+          "Checked exact HTTP status code and response JSON/text body",
+          "Verified Authorization header format and token expiry",
+          "Confirmed request URL and HTTP verb (GET/POST/PUT/DELETE)",
+          "Inspected server/gateway logs for 5xx errors"
+        ],
+        snippets: [
+          {
+            label: "Verbose cURL Request for Status & Headers",
+            code: "curl -i -s -X GET \"https://api.example.com/v1/health\" \\\n  -H \"Authorization: Bearer YOUR_TOKEN\""
+          }
+        ],
+        faqs: [
+          { q: "What is the difference between 401 and 403?", a: "401 means authentication failed or is missing; 403 means you are authenticated but not authorized for that resource." }
+        ]
+      },
+      {
+        id: 54,
+        title: "Fix JSON Parse Errors, Trailing Commas, and Encoding Issues",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Eliminate 'Unexpected token' JSON syntax errors caused by trailing commas, single quotes, or BOM characters.",
+        steps: [
+          "Remember standard JSON requires double quotes around keys and string values—no single quotes.",
+          "Remove trailing commas after the last item in arrays or objects.",
+          "Check that the response body is actually JSON and not an HTML error page.",
+          "Strip UTF-8 BOM if a file parser chokes on leading invisible characters."
+        ],
+        checklist: [
+          "Replaced single quotes with double quotes",
+          "Removed trailing commas after last array/object element",
+          "Escaped unescaped newlines or quotes inside strings",
+          "Confirmed response Content-Type is JSON"
+        ],
+        snippets: [
+          {
+            label: "Validate & Pretty-Print JSON via Python",
+            code: "python3 -m json.tool input.json"
+          }
+        ],
+        faqs: [
+          { q: "Why does JavaScript object syntax fail in JSON.parse()?", a: "JSON is stricter than JS object literals: keys must be double-quoted, comments aren't allowed, and trailing commas are invalid." }
+        ]
+      },
+      {
+        id: 55,
+        title: "Fix Localhost Port Already in Use (EADDRINUSE)",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Find and stop leftover dev servers or background processes holding port 3000, 5173, or 8000.",
+        steps: [
+          "Identify which PID is listening on the target port.",
+          "Stop the leftover terminal session or terminate the conflicting process cleanly.",
+          "Start your dev server again or pass a different port flag.",
+          "Verify the new server responds as expected."
+        ],
+        checklist: [
+          "Found PID listening on the target port",
+          "Closed previous dev server windows if running",
+          "Stopped conflicting process",
+          "Confirmed port is free before restarting"
+        ],
+        snippets: [
+          {
+            label: "Find Process on Port (macOS / Linux)",
+            code: "lsof -i :3000\n# Or kill PID:\n# kill -9 <PID>"
+          },
+          {
+            label: "Find Process on Port (Windows CMD)",
+            code: "netstat -ano | findstr :3000"
+          }
+        ],
+        faqs: [
+          { q: "Why does EADDRINUSE happen after closing a terminal window?", a: "Closing a terminal window doesn't always stop child Node, Python, or Vite processes bound to the port." }
+        ]
+      },
+      {
+        id: 56,
+        title: "Fix Environment Variables (.env) Not Loading in Apps",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "5 min",
+        summary: "Troubleshoot missing or undefined environment variables across local shells, bundlers, and cloud hosts.",
+        steps: [
+          "Verify the file is named .env (not .env.txt) in the expected working directory.",
+          "Restart your dev server or build process after editing .env files.",
+          "Check framework prefix rules (such as VITE_ or NEXT_PUBLIC_) when exposing variables to frontend code.",
+          "Never commit real secrets in .env to Git—keep .env in .gitignore."
+        ],
+        checklist: [
+          "Confirmed .env filename and directory location",
+          "Restarted server/bundler after edits",
+          "Checked frontend exposure prefix rules",
+          "Verified .env is listed in .gitignore"
+        ],
+        snippets: [
+          {
+            label: "Check Environment Variable in Shell",
+            code: "echo \"$API_BASE_URL\""
+          }
+        ],
+        faqs: [
+          { q: "Why is process.env.MY_VAR undefined in my browser code?", a: "Most frontend bundlers only expose variables starting with a specific prefix (like VITE_) to client bundles to prevent leaking secrets." }
+        ]
+      },
+      {
+        id: 57,
+        title: "Fix Slow Website / Page Load & Render-Blocking Assets",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Intermediate",
+        timeToFix: "8 min",
+        summary: "Improve page load speed by optimizing large images, deferring non-critical scripts, and checking slow requests.",
+        steps: [
+          "Open DevTools > Network (with Disable cache checked while open) and sort by Waterfall or Size.",
+          "Compress oversized images and use modern formats (WebP/AVIF) with explicit width and height.",
+          "Defer non-essential scripts and avoid heavy synchronous scripts in <head>.",
+          "Check server response time (TTFB) and enable gzip/Brotli compression."
+        ],
+        checklist: [
+          "Inspected largest assets and slowest requests in Network tab",
+          "Compressed heavy images and set dimensions",
+          "Avoided render-blocking scripts where possible",
+          "Tested on throttled mobile connection in DevTools"
+        ],
+        snippets: [
+          {
+            label: "Responsive Image with Explicit Dimensions",
+            code: "<img src=\"hero.webp\" alt=\"Dashboard preview\" width=\"1200\" height=\"630\" loading=\"lazy\" />"
+          }
+        ],
+        faqs: [
+          { q: "What is the biggest quick win for slow image-heavy pages?", a: "Resizing huge camera photos to display dimensions and compressing them before uploading typically cuts transfer size dramatically." }
+        ]
+      },
+      {
+        id: 58,
+        title: "Fix Broken CSS Layout, Overflow, or Z-Index Stacking",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "6 min",
+        summary: "Debug horizontal page overflow, clipped flex/grid items, and modals or dropdowns hidden behind elements.",
+        steps: [
+          "Inspect the overflowing element in DevTools and check for fixed widths or long unbreakable strings.",
+          "Remember min-width: auto on flex/grid children can prevent shrinking—add min-w-0 when needed.",
+          "Check stacking contexts: z-index only compares within the same stacking context (e.g., opacity, transform, position).",
+          "Test across mobile and desktop viewports."
+        ],
+        checklist: [
+          "Found element causing horizontal scroll in DevTools",
+          "Checked min-w-0 on flex/grid items if needed",
+          "Verified parent stacking context for z-index issues",
+          "Tested responsive layout at mobile width"
+        ],
+        snippets: [
+          {
+            label: "Prevent Flex/Grid Child Overflow & Wrap Long Tokens",
+            code: ".safe-panel {\n  min-width: 0;\n  overflow-wrap: anywhere;\n}"
+          }
+        ],
+        faqs: [
+          { q: "Why does z-index: 9999 still appear behind another element?", a: "An ancestor with a lower z-index or a CSS property like transform/opacity/filter can create a lower stacking context." }
+        ]
+      },
+      {
+        id: 59,
+        title: "Fix SQLite / Database Locked or Connection Pool Exhausted",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Intermediate",
+        timeToFix: "7 min",
+        summary: "Resolve 'database is locked' errors and leaked connections in local apps and backend services.",
+        steps: [
+          "Ensure every database connection, cursor, or transaction is closed/released in a finally/cleanup block.",
+          "Avoid holding open transactions while making slow network or file calls.",
+          "For SQLite concurrent reads, enable WAL mode (PRAGMA journal_mode=WAL) and configure a busy timeout.",
+          "Check connection pool max limits vs. worker concurrency."
+        ],
+        checklist: [
+          "Closed/returned DB connections in cleanup/finally blocks",
+          "Kept transactions short and outside network calls",
+          "Configured busy timeout / WAL mode where appropriate",
+          "Checked for long-running unclosed queries"
+        ],
+        snippets: [
+          {
+            label: "Enable WAL Mode & Busy Timeout in SQLite",
+            code: "PRAGMA journal_mode=WAL;\nPRAGMA busy_timeout=5000;"
+          }
+        ],
+        faqs: [
+          { q: "Why does SQLite say 'database is locked' during writes?", a: "SQLite serializes write transactions; long-held transactions or another process holding a write lock can cause contention." }
+        ]
+      },
+      {
+        id: 60,
+        title: "Fix Clipboard Copy Failing in Browsers or Iframes",
+        category: "Software & Dev Fixes",
+        platform: "Web / Dev / Apps",
+        difficulty: "Beginner",
+        timeToFix: "4 min",
+        summary: "Make copy-to-clipboard buttons reliable across HTTPS, localhost, and sandboxed iframes using safe fallbacks.",
+        steps: [
+          "Trigger clipboard writes inside a direct user gesture handler (such as a click event).",
+          "Try navigator.clipboard.writeText() when available in a secure context with permission.",
+          "Provide a textarea + document.execCommand('copy') fallback for environments where async clipboard is restricted.",
+          "Display clear visual feedback (button state or toast) so users know the copy succeeded."
+        ],
+        checklist: [
+          "Called copy logic inside a user click event",
+          "Included fallback when async clipboard is blocked",
+          "Restored focus/DOM cleanly after fallback",
+          "Showed clear confirmation feedback to user"
+        ],
+        snippets: [
+          {
+            label: "Safe Clipboard Helper with Fallback",
+            code: "function copySafe(text) {\n  const ta = document.createElement('textarea');\n  ta.value = text;\n  ta.setAttribute('readonly', '');\n  ta.style.position = 'fixed';\n  ta.style.left = '-9999px';\n  document.body.appendChild(ta);\n  ta.select();\n  try { document.execCommand('copy'); } finally { document.body.removeChild(ta); }\n}"
+          }
+        ],
+        faqs: [
+          { q: "Why does navigator.clipboard.writeText() sometimes reject inside embedded previews?", a: "Embedded iframes may restrict clipboard permissions unless allowed by the parent frame or handled via a fallback." }
+        ]
+      }
+    ].map(g => ({ ...g, slug: makeSlug(g.id, g.title) }));
+
+    // ==================== STATE & STORAGE ====================
+    const CATEGORIES = [
+      "All Guides",
+      "Windows & Mac Errors",
+      "Excel & Google Sheets",
+      "Software & Dev Fixes"
+    ];
+
+    const PLATFORMS = [
+      "All Platforms",
+      "Windows",
+      "macOS",
+      "Excel",
+      "Google Sheets",
+      "Web / Dev / Apps"
+    ];
+
+    const DIFFICULTIES = [
+      "All Levels",
+      "Beginner",
+      "Intermediate"
+    ];
+
+    let state = {
+      category: "All Guides",
+      platform: "All Platforms",
+      difficulty: "All Levels",
+      search: "",
+      savedOnly: false,
+      page: 1,
+      perPage: 12,
+      showAll: false
+    };
+
+    const STORAGE_KEYS = {
+      bookmarks: "fixflow_hub_bookmarks_v1",
+      checklistPrefix: "fixflow_hub_checklist_v1_"
+    };
+
+    let bookmarkedIds = loadBookmarks();
+
+    function loadBookmarks() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.bookmarks);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed.map(Number) : [];
+      } catch (err) {
+        return [];
+      }
+    }
+
+    function saveBookmarks() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.bookmarks, JSON.stringify(bookmarkedIds));
+      } catch (err) {
+        // Ignore storage quota/restriction issues gracefully
+      }
+      updateHeaderSavedBadge();
+    }
+
+    function isBookmarked(id) {
+      return bookmarkedIds.includes(Number(id));
+    }
+
+    function toggleBookmark(id) {
+      const numId = Number(id);
+      const idx = bookmarkedIds.indexOf(numId);
+      if (idx > -1) {
+        bookmarkedIds.splice(idx, 1);
+        showToast("Removed from Saved Guides.");
+      } else {
+        bookmarkedIds.push(numId);
+        showToast("Saved to your guides list!");
+      }
+      saveBookmarks();
+      renderRoute();
+    }
+
+    function updateHeaderSavedBadge() {
+      const el = document.getElementById("headerSavedCount");
+      if (el) el.textContent = String(bookmarkedIds.length);
+    }
+
+    function loadChecklistState(guideId) {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.checklistPrefix + guideId);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (err) {
+        return [];
+      }
+    }
+
+    function toggleChecklistItem(guideId, stepIndex) {
+      const current = new Set(loadChecklistState(guideId));
+      if (current.has(stepIndex)) {
+        current.delete(stepIndex);
+      } else {
+        current.add(stepIndex);
+      }
+      try {
+        localStorage.setItem(STORAGE_KEYS.checklistPrefix + guideId, JSON.stringify(Array.from(current)));
+      } catch (err) {
+        // Ignore storage errors
+      }
+      updateChecklistProgressUI(guideId);
+    }
+
+    function updateChecklistProgressUI(guideId) {
+      const guide = RAW_GUIDES.find(g => g.id === guideId);
+      if (!guide) return;
+      const checked = loadChecklistState(guideId);
+      const total = guide.checklist.length;
+      const done = checked.length;
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+      const labelEl = document.getElementById("checklistProgressText");
+      const barEl = document.getElementById("checklistProgressBar");
+      if (labelEl) labelEl.textContent = `${done} of ${total} complete (${pct}%)`;
+      if (barEl) barEl.style.width = `${pct}%`;
+    }
+
+    // ==================== CLIPBOARD & TOAST ====================
+    let toastTimer = null;
+    function showToast(msg) {
+      const banner = document.getElementById("toastBanner");
+      const textEl = document.getElementById("toastText");
+      if (!banner || !textEl) return;
+      textEl.textContent = msg;
+      banner.classList.remove("translate-y-20", "opacity-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add("translate-y-20", "opacity-0");
+      }, 2500);
+    }
+
+    function copyText(text, successMsg = "Copied to clipboard!") {
+      if (!text) return;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg);
+        }).catch(() => {
+          copyFallback(text, successMsg);
+        });
+      } else {
+        copyFallback(text, successMsg);
+      }
+    }
+
+    function copyFallback(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (err) {
+        showToast("Unable to copy automatically. Please select and copy manually.");
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    // ==================== ESCAPING & BADGES ====================
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function getCategoryBadgeClass(category) {
+      if (category === "Windows & Mac Errors") return "bg-sky-50 text-sky-700 border-sky-200";
+      if (category === "Excel & Google Sheets") return "bg-emerald-50 text-emerald-700 border-emerald-200";
+      return "bg-indigo-50 text-indigo-700 border-indigo-200";
+    }
+
+    function getDifficultyBadgeClass(difficulty) {
+      if (difficulty === "Beginner") return "bg-slate-100 text-slate-700 border-slate-200";
+      return "bg-amber-50 text-amber-800 border-amber-200";
+    }
+
+    // ==================== FILTERING ====================
+    function getFilteredGuides() {
+      const q = state.search.trim().toLowerCase();
+      return RAW_GUIDES.filter(g => {
+        if (state.category !== "All Guides" && g.category !== state.category) return false;
+        if (state.platform !== "All Platforms" && g.platform !== state.platform) return false;
+        if (state.difficulty !== "All Levels" && g.difficulty !== state.difficulty) return false;
+        if (state.savedOnly && !isBookmarked(g.id)) return false;
+
+        if (!q) return true;
+        const inTitle = g.title.toLowerCase().includes(q);
+        const inSummary = g.summary.toLowerCase().includes(q);
+        const inCategory = g.category.toLowerCase().includes(q);
+        const inPlatform = g.platform.toLowerCase().includes(q);
+        const inSnippets = g.snippets.some(s =>
+          s.label.toLowerCase().includes(q) || s.code.toLowerCase().includes(q)
+        );
+        return inTitle || inSummary || inCategory || inPlatform || inSnippets;
+      });
+    }
+
+    // ==================== HOME VIEW RENDERER ====================
+    function renderHomeView() {
+      document.title = "FixFlow Hub | 60 Tech Troubleshooting & Spreadsheet Formula Guides";
+      const app = document.getElementById("appContainer");
+      const filtered = getFilteredGuides();
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / state.perPage));
+      if (state.page > totalPages) state.page = totalPages;
+
+      const startIdx = state.showAll ? 0 : (state.page - 1) * state.perPage;
+      const endIdx = state.showAll ? total : Math.min(startIdx + state.perPage, total);
+      const visibleGuides = filtered.slice(startIdx, endIdx);
+
+      const categoryPillsHtml = CATEGORIES.map(cat => {
+        const count = cat === "All Guides"
+          ? RAW_GUIDES.length
+          : RAW_GUIDES.filter(g => g.category === cat).length;
+        const active = state.category === cat;
+        return `
+          <button
+            type="button"
+            onclick="setCategoryFilter('${escapeHtml(cat)}')"
+            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all inline-flex items-center gap-2 ${
+              active
+                ? "bg-brand-600 text-white border-brand-600 shadow-sm"
+                : "bg-white text-slate-700 border-slate-200 hover:border-brand-300 hover:bg-brand-50/40"
+            }"
+          >
+            <span>${escapeHtml(cat)}</span>
+            <span class="text-xs px-1.5 py-0.2 rounded-md ${active ? "bg-brand-500 text-white" : "bg-slate-100 text-slate-500"}">${count}</span>
+          </button>
+        `;
+      }).join("");
+
+      const platformOptionsHtml = PLATFORMS.map(p =>
+        `<option value="${escapeHtml(p)}" ${state.platform === p ? "selected" : ""}>${escapeHtml(p)}</option>`
+      ).join("");
+
+      const difficultyOptionsHtml = DIFFICULTIES.map(d =>
+        `<option value="${escapeHtml(d)}" ${state.difficulty === d ? "selected" : ""}>${escapeHtml(d)}</option>`
+      ).join("");
+
+      const cardsHtml = visibleGuides.map(g => {
+        const saved = isBookmarked(g.id);
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between overflow-hidden">
+            <div class="p-5 sm:p-6">
+              <div class="flex items-start justify-between gap-2 mb-3">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-lg border ${getCategoryBadgeClass(g.category)}">
+                    ${escapeHtml(g.category)}
+                  </span>
+                  <span class="text-[11px] font-semibold px-2 py-1 rounded-lg border ${getDifficultyBadgeClass(g.difficulty)}">
+                    ${escapeHtml(g.difficulty)}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onclick="toggleBookmark(${g.id})"
+                  aria-label="${saved ? "Remove bookmark" : "Bookmark guide"}"
+                  title="${saved ? "Saved" : "Save guide"}"
+                  class="p-1.5 rounded-lg border transition-colors shrink-0 ${
+                    saved
+                      ? "bg-amber-50 border-amber-300 text-amber-500"
+                      : "bg-white border-slate-200 text-slate-400 hover:text-amber-500 hover:border-amber-200"
+                  }"
+                >
+                  <svg class="w-4 h-4" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                  </svg>
+                </button>
+              </div>
+
+              <h2 class="text-lg font-bold text-slate-900 leading-snug mb-2">
+                <a href="guides/${escapeHtml(g.slug)}.html" class="hover:text-brand-600 transition-colors">
+                  <span class="text-xs font-mono text-slate-400 mr-1.5">#${g.id}</span>${escapeHtml(g.title)}
+                </a>
+              </h2>
+
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                ${escapeHtml(g.summary)}
+              </p>
+            </div>
+
+            <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between gap-3">
+              <div class="text-xs text-slate-500 flex items-center gap-2">
+                <span class="font-semibold text-slate-700">${escapeHtml(g.platform)}</span>
+                <span>•</span>
+                <span>${escapeHtml(g.timeToFix)}</span>
+              </div>
+              <a
+                href="guides/${escapeHtml(g.slug)}.html"
+                class="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition-colors shadow-sm"
+              >
+                <span>Guide බලන්න</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      let paginationButtonsHtml = "";
+      if (!state.showAll && totalPages > 1) {
+        const pageNums = [];
+        for (let i = 1; i <= totalPages; i++) {
+          const active = i === state.page;
+          pageNums.push(`
+            <button
+              type="button"
+              onclick="goToPage(${i})"
+              class="w-8 h-8 rounded-xl text-xs font-semibold border transition-colors ${
+                active
+                  ? "bg-brand-600 text-white border-brand-600 shadow-sm"
+                  : "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
+              }"
+            >
+              ${i}
+            </button>
+          `);
+        }
+
+        paginationButtonsHtml = `
+          <div class="flex flex-wrap items-center justify-center gap-1.5">
+            <button
+              type="button"
+              onclick="goToPage(${state.page - 1})"
+              ${state.page === 1 ? "disabled" : ""}
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-200 ${
+                state.page === 1 ? "text-slate-300 cursor-not-allowed bg-slate-50" : "text-slate-700 hover:bg-slate-100 bg-white"
+              }"
+            >
+              Prev
+            </button>
+            ${pageNums.join("")}
+            <button
+              type="button"
+              onclick="goToPage(${state.page + 1})"
+              ${state.page === totalPages ? "disabled" : ""}
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-200 ${
+                state.page === totalPages ? "text-slate-300 cursor-not-allowed bg-slate-50" : "text-slate-700 hover:bg-slate-100 bg-white"
+              }"
+            >
+              Next
+            </button>
+          </div>
+        `;
+      }
+
+      const quickTableRows = RAW_GUIDES.map(g => `
+        <tr class="hover:bg-slate-50 transition-colors">
+          <td class="px-4 py-3 text-xs font-mono text-slate-500 whitespace-nowrap">#${g.id}</td>
+          <td class="px-4 py-3 text-xs font-semibold text-slate-700 whitespace-nowrap">${escapeHtml(g.platform)}</td>
+          <td class="px-4 py-3 text-sm font-semibold text-slate-900">
+            <a href="guides/${escapeHtml(g.slug)}.html" class="hover:text-brand-600 underline-offset-2 hover:underline">${escapeHtml(g.title)}</a>
+          </td>
+          <td class="px-4 py-3 text-xs text-slate-600 hidden sm:table-cell">${escapeHtml(g.category)}</td>
+          <td class="px-4 py-3 text-xs font-semibold text-slate-600 whitespace-nowrap">${escapeHtml(g.difficulty)}</td>
+        </tr>
+      `).join("");
+
+      app.innerHTML = `
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+          <!-- Hero & Search -->
+          <section class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 mb-8 shadow-sm">
+            <div class="max-w-3xl mx-auto text-center">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100 text-xs font-semibold mb-4">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                60 Complete Step-by-Step Guides • Interactive Checklists &amp; Snippets (සිංහල)
+              </span>
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-3">
+                Tech Errors නිවැරදි කර Formulas ඉක්මනින් <span class="text-brand-600">ඉගෙනගන්න</span>
+              </h1>
+              <p class="text-sm sm:text-base text-slate-600 mb-7 leading-relaxed">
+                20 Windows &amp; macOS error fixes, 20 Excel &amp; Google Sheets formula guides සහ 20 software &amp; developer troubleshooting guides සිංහලෙන් සොයන්න.
+              </p>
+
+              <!-- Search Input -->
+              <div class="relative max-w-2xl mx-auto">
+                <svg class="w-5 h-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <input
+                  id="searchInput"
+                  type="text"
+                  value="${escapeHtml(state.search)}"
+                  oninput="handleSearchInput(this.value)"
+                  placeholder="Error code, formula හෝ tool සොයන්න (උදා: 0x80070005, XLOOKUP, QUERY, Docker, CORS)..."
+                  class="w-full pl-12 pr-20 py-3.5 rounded-2xl border border-slate-300 bg-slate-50 focus:bg-white text-slate-900 placeholder-slate-400 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent transition-all"
+                />
+                ${state.search ? `
+                  <button
+                    type="button"
+                    onclick="clearSearchInput()"
+                    class="absolute right-3 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-semibold"
+                  >
+                    Clear
+                  </button>
+                ` : ""}
+              </div>
+
+              <!-- Quick Search Chips -->
+              <div class="flex flex-wrap items-center justify-center gap-2 mt-3.5 text-xs text-slate-500">
+                <span>ඉක්මන් සෙවුම්:</span>
+                <button type="button" onclick="applyQuickSearch('0x80070005')" class="hover:text-brand-600 underline decoration-slate-300">0x80070005</button>
+                <span>•</span>
+                <button type="button" onclick="applyQuickSearch('XLOOKUP')" class="hover:text-brand-600 underline decoration-slate-300">XLOOKUP</button>
+                <span>•</span>
+                <button type="button" onclick="applyQuickSearch('QUERY')" class="hover:text-brand-600 underline decoration-slate-300">QUERY</button>
+                <span>•</span>
+                <button type="button" onclick="applyQuickSearch('Git')" class="hover:text-brand-600 underline decoration-slate-300">Git Merge</button>
+                <span>•</span>
+                <button type="button" onclick="applyQuickSearch('macOS')" class="hover:text-brand-600 underline decoration-slate-300">macOS</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Category Pills & Secondary Filters -->
+          <section aria-label="Filters" class="mb-6 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              ${categoryPillsHtml}
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <label class="sr-only" for="platformSelect">Platform</label>
+                <select
+                  id="platformSelect"
+                  onchange="setPlatformFilter(this.value)"
+                  class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-600"
+                >
+                  ${platformOptionsHtml}
+                </select>
+
+                <label class="sr-only" for="difficultySelect">Difficulty</label>
+                <select
+                  id="difficultySelect"
+                  onchange="setDifficultyFilter(this.value)"
+                  class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-600"
+                >
+                  ${difficultyOptionsHtml}
+                </select>
+
+                <button
+                  type="button"
+                  onclick="toggleSavedFilter()"
+                  class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-colors ${
+                    state.savedOnly
+                      ? "bg-amber-50 border-amber-400 text-amber-900"
+                      : "bg-white border-slate-300 text-slate-700 hover:bg-slate-50"
+                  }"
+                >
+                  Saved Only (${bookmarkedIds.length})
+                </button>
+
+                <button
+                  type="button"
+                  onclick="resetAllFilters()"
+                  class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+                >
+                  Reset
+                </button>
+              </div>
+
+              <div class="text-xs sm:text-sm font-semibold text-slate-600">
+                ${total === 0
+                  ? "Showing 0 guides"
+                  : state.showAll
+                    ? `Showing all ${total} guide${total === 1 ? "" : "s"}`
+                    : `Showing ${startIdx + 1}–${endIdx} of ${total} guide${total === 1 ? "" : "s"}`}
+              </div>
+            </div>
+          </section>
+
+          <!-- Guides Grid or Empty State -->
+          ${total === 0 ? `
+            <div class="bg-white rounded-3xl border border-slate-200 p-12 text-center mb-10">
+              <h2 class="text-lg font-bold text-slate-900 mb-2">No matching guides found</h2>
+              <p class="text-sm text-slate-500 max-w-md mx-auto mb-5">
+                Try another search keyword or reset your category, platform, or difficulty filters.
+              </p>
+              <button
+                type="button"
+                onclick="resetAllFilters()"
+                class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition-colors"
+              >
+                Reset All Filters
+              </button>
+            </div>
+          ` : `
+            <section aria-label="Troubleshooting Guides" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+              ${cardsHtml}
+            </section>
+          `}
+
+          <!-- Pagination & Show All Toggle -->
+          ${total > 0 ? `
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 mb-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex items-center gap-3 text-xs sm:text-sm text-slate-600">
+                <span class="font-semibold text-slate-800">
+                  ${state.showAll ? "All Guides View" : `Page ${state.page} of ${totalPages}`}
+                </span>
+                <span>•</span>
+                <button
+                  type="button"
+                  onclick="toggleShowAllMode()"
+                  class="text-brand-600 hover:text-brand-700 font-semibold underline underline-offset-2"
+                >
+                  ${state.showAll ? "Paginate (12 per page)" : "Show All Guides"}
+                </button>
+              </div>
+              ${paginationButtonsHtml}
+            </div>
+          ` : ""}
+
+          <!-- Quick Reference Lookup Table -->
+          <section id="quick-reference" class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+              <div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Quick-Reference Guide Index (සියලුම 60 Guides)</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">ඕනෑම Error fix එකකට, Formula guide එකකට හෝ Developer walkthrough එකකට කෙලින්ම යන්න.</p>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 max-h-[460px] overflow-y-auto">
+              <table class="min-w-full divide-y divide-slate-200 text-left">
+                <thead class="bg-slate-50 sticky top-0 z-10">
+                  <tr>
+                    <th class="px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">ID</th>
+                    <th class="px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">Platform</th>
+                    <th class="px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">Guide Title</th>
+                    <th class="px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500 hidden sm:table-cell">Category</th>
+                    <th class="px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">Level</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 bg-white">
+                  ${quickTableRows}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      `;
+
+      // Restore cursor focus cleanly if typing in search box
+      const searchEl = document.getElementById("searchInput");
+      if (searchEl && document.activeElement === searchEl) {
+        const len = searchEl.value.length;
+        searchEl.setSelectionRange(len, len);
+      }
+    }
+
+    // ==================== GUIDE DETAIL VIEW RENDERER ====================
+    let activeSnippetIdx = 0;
+
+    function renderGuideDetailView(slug) {
+      const guide = RAW_GUIDES.find(g => g.slug === slug) || RAW_GUIDES.find(g => String(g.id) === slug);
+      if (!guide) {
+        renderHomeView();
+        return;
+      }
+
+      activeSnippetIdx = 0;
+      document.title = `${guide.title} | FixFlow Hub`;
+
+      const app = document.getElementById("appContainer");
+      const saved = isBookmarked(guide.id);
+      const checkedIndices = loadChecklistState(guide.id);
+
+      const stepsHtml = guide.steps.map((step, idx) => `
+        <li class="flex items-start gap-3.5 bg-slate-50/80 border border-slate-200/80 rounded-2xl p-4">
+          <span class="w-7 h-7 rounded-xl bg-brand-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+            ${idx + 1}
+          </span>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">${escapeHtml(step)}</p>
+        </li>
+      `).join("");
+
+      const checklistHtml = guide.checklist.map((item, idx) => {
+        const isChecked = checkedIndices.includes(idx);
+        return `
+          <label class="flex items-start gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors">
+            <input
+              type="checkbox"
+              ${isChecked ? "checked" : ""}
+              onchange="toggleChecklistItem(${guide.id}, ${idx})"
+              class="mt-1 w-4 h-4 rounded text-brand-600 border-slate-300 focus:ring-brand-600"
+            />
+            <span class="text-sm text-slate-700 leading-snug">${escapeHtml(item)}</span>
+          </label>
+        `;
+      }).join("");
+
+      const snippetTabsHtml = guide.snippets.map((sn, idx) => {
+        const active = idx === 0;
+        return `
+          <button
+            type="button"
+            id="snippetTab-${idx}"
+            onclick="switchSnippetTab(${guide.id}, ${idx})"
+            class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${
+              active
+                ? "bg-brand-600 text-white border-brand-600"
+                : "bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700"
+            }"
+          >
+            ${escapeHtml(sn.label)}
+          </button>
+        `;
+      }).join("");
+
+      const initialSnippet = guide.snippets[0] || { label: "Snippet", code: "" };
+
+      const faqsHtml = guide.faqs.map(f => `
+        <div class="border border-slate-200 rounded-2xl p-4 bg-slate-50/50">
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 mb-1.5">${escapeHtml(f.q)}</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">${escapeHtml(f.a)}</p>
+        </div>
+      `).join("");
+
+      const relatedGuides = RAW_GUIDES
+        .filter(item => item.category === guide.category && item.id !== guide.id)
+        .slice(0, 3);
+
+      const relatedHtml = relatedGuides.map(rel => `
+        <a
+          href="guides/${escapeHtml(rel.slug)}.html"
+          class="block bg-white rounded-2xl border border-slate-200 hover:border-brand-300 p-4 transition-all shadow-sm hover:shadow"
+        >
+          <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600">#${rel.id} • ${escapeHtml(rel.platform)}</span>
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 mt-1 leading-snug">${escapeHtml(rel.title)}</h3>
+          <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">${escapeHtml(rel.summary)}</p>
+        </a>
+      `).join("");
+
+      app.innerHTML = `
+        <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+          <!-- Breadcrumbs & Back -->
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5 text-xs sm:text-sm">
+            <nav aria-label="Breadcrumb" class="flex items-center flex-wrap gap-1.5 text-slate-500">
+              <a href="#/" class="hover:text-brand-600 font-medium">Home</a>
+              <span>/</span>
+              <a href="#/" onclick="jumpCategory('${escapeHtml(guide.category)}')" class="hover:text-brand-600 font-medium">${escapeHtml(guide.category)}</a>
+              <span>/</span>
+              <span class="text-slate-800 font-semibold truncate max-w-[220px] sm:max-w-sm">${escapeHtml(guide.title)}</span>
+            </nav>
+
+            <a href="#/" class="inline-flex items-center gap-1.5 text-brand-600 hover:text-brand-700 font-semibold">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+              </svg>
+              <span>Back to All Guides</span>
+            </a>
+          </div>
+
+          <!-- Guide Header Card -->
+          <article class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm mb-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold px-3 py-1 rounded-lg border ${getCategoryBadgeClass(guide.category)}">
+                  ${escapeHtml(guide.category)}
+                </span>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">
+                  ${escapeHtml(guide.platform)}
+                </span>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg border ${getDifficultyBadgeClass(guide.difficulty)}">
+                  ${escapeHtml(guide.difficulty)}
+                </span>
+                <span class="text-xs font-medium text-slate-500">
+                  Est. time: ${escapeHtml(guide.timeToFix)}
+                </span>
+              </div>
+
+              <button
+                type="button"
+                onclick="toggleBookmark(${guide.id})"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border transition-colors ${
+                  saved
+                    ? "bg-amber-50 border-amber-300 text-amber-900"
+                    : "bg-white border-slate-300 text-slate-700 hover:bg-slate-50"
+                }"
+              >
+                <svg class="w-4 h-4 ${saved ? "text-amber-500" : "text-slate-400"}" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                </svg>
+                <span>${saved ? "Saved" : "Save Guide"}</span>
+              </button>
+            </div>
+
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
+              ${escapeHtml(guide.title)}
+            </h1>
+            <p class="text-base text-slate-600 leading-relaxed">
+              ${escapeHtml(guide.summary)}
+            </p>
+          </article>
+
+          <!-- Step-by-Step Resolution -->
+          <section class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm mb-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-4">Step-by-Step Fix (පියවරෙන් පියවර)</h2>
+            <ol class="space-y-3">
+              ${stepsHtml}
+            </ol>
+          </section>
+
+          <!-- Interactive Code / Formula / Command Switcher -->
+          <section class="bg-slate-900 text-white rounded-3xl border border-slate-800 p-6 sm:p-8 shadow-sm mb-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <h2 class="text-lg sm:text-xl font-bold text-white">Commands, Formulas &amp; Snippets</h2>
+                <p class="text-xs text-slate-400 mt-0.5">Tab එකක් තෝරා එක් Click එකකින් Copy කරන්න.</p>
+              </div>
+              <button
+                type="button"
+                onclick="copyActiveSnippet(${guide.id})"
+                class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-semibold transition-colors shrink-0"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Copy Snippet</span>
+              </button>
+            </div>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+              ${snippetTabsHtml}
+            </div>
+
+            <pre id="activeSnippetBox" class="bg-slate-950 border border-slate-800 rounded-2xl p-4 font-mono text-xs sm:text-sm text-emerald-300 overflow-x-auto leading-relaxed"><code>${escapeHtml(initialSnippet.code)}</code></pre>
+          </section>
+
+          <!-- Interactive Diagnostic Checklist -->
+          <section class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm mb-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <h2 class="text-xl font-bold text-slate-900">Verification Checklist (තහවුරු කිරීම)</h2>
+              <span id="checklistProgressText" class="text-xs font-bold text-brand-700 bg-brand-50 px-3 py-1 rounded-full">0 of ${guide.checklist.length} complete (0%)</span>
+            </div>
+            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-5">
+              <div id="checklistProgressBar" class="h-full bg-brand-600 transition-all duration-300" style="width: 0%"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${checklistHtml}
+            </div>
+          </section>
+
+          <!-- FAQ Section -->
+          <section class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm mb-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-4">Frequently Asked Questions (නිතර අසන ප්‍රශ්න)</h2>
+            <div class="space-y-3">
+              ${faqsHtml}
+            </div>
+          </section>
+
+          <!-- Related Guides -->
+          <section>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">More in ${escapeHtml(guide.category)}</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              ${relatedHtml}
+            </div>
+          </section>
+        </main>
+      `;
+
+      updateChecklistProgressUI(guide.id);
+    }
+
+    function switchSnippetTab(guideId, idx) {
+      const guide = RAW_GUIDES.find(g => g.id === guideId);
+      if (!guide || !guide.snippets[idx]) return;
+      activeSnippetIdx = idx;
+
+      guide.snippets.forEach((_, i) => {
+        const tab = document.getElementById(`snippetTab-${i}`);
+        if (!tab) return;
+        if (i === idx) {
+          tab.className = "px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors bg-brand-600 text-white border-brand-600";
+        } else {
+          tab.className = "px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700";
+        }
+      });
+
+      const box = document.getElementById("activeSnippetBox");
+      if (box) {
+        box.innerHTML = `<code>${escapeHtml(guide.snippets[idx].code)}</code>`;
+      }
+    }
+
+    function copyActiveSnippet(guideId) {
+      const guide = RAW_GUIDES.find(g => g.id === guideId);
+      if (!guide) return;
+      const snip = guide.snippets[activeSnippetIdx] || guide.snippets[0];
+      if (snip) {
+        copyText(snip.code, `Copied "${snip.label}"!`);
+      }
+    }
+
+    // ==================== FILTER & UI HANDLERS ====================
+    function setCategoryFilter(category) {
+      state.category = category;
+      state.page = 1;
+      if (!window.location.hash || window.location.hash.startsWith("#/guides/")) {
+        window.location.hash = "#/";
+      } else {
+        renderHomeView();
+      }
+    }
+
+    function jumpCategory(category) {
+      state.category = category;
+      state.page = 1;
+      if (window.location.hash === "#/" || window.location.hash === "") {
+        renderHomeView();
+      } else {
+        window.location.hash = "#/";
+      }
+    }
+
+    function setPlatformFilter(platform) {
+      state.platform = platform;
+      state.page = 1;
+      renderHomeView();
+    }
+
+    function setDifficultyFilter(difficulty) {
+      state.difficulty = difficulty;
+      state.page = 1;
+      renderHomeView();
+    }
+
+    function handleSearchInput(val) {
+      state.search = val;
+      state.page = 1;
+      renderHomeView();
+    }
+
+    function clearSearchInput() {
+      state.search = "";
+      state.page = 1;
+      renderHomeView();
+    }
+
+    function applyQuickSearch(term) {
+      state.search = term;
+      state.page = 1;
+      renderHomeView();
+    }
+
+    function toggleSavedFilter() {
+      state.savedOnly = !state.savedOnly;
+      state.page = 1;
+      renderHomeView();
+    }
+
+    function toggleSavedFromHeader() {
+      state.savedOnly = true;
+      state.page = 1;
+      if (window.location.hash !== "#/" && window.location.hash !== "") {
+        window.location.hash = "#/";
+      } else {
+        renderHomeView();
+      }
+    }
+
+    function resetAllFilters() {
+      state.category = "All Guides";
+      state.platform = "All Platforms";
+      state.difficulty = "All Levels";
+      state.search = "";
+      state.savedOnly = false;
+      state.page = 1;
+      renderHomeView();
+    }
+
+    function goToPage(pageNum) {
+      const total = getFilteredGuides().length;
+      const maxPage = Math.max(1, Math.ceil(total / state.perPage));
+      state.page = Math.min(Math.max(1, pageNum), maxPage);
+      renderHomeView();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleShowAllMode() {
+      state.showAll = !state.showAll;
+      state.page = 1;
+      renderHomeView();
+    }
+
+    // ==================== HASH ROUTER ====================
+    function renderRoute() {
+      updateHeaderSavedBadge();
+      const hash = window.location.hash || "#/";
+      const guideMatch = hash.match(/^#\/guides\/([^/?#]+)/);
+
+      if (guideMatch && guideMatch[1]) {
+        renderGuideDetailView(decodeURIComponent(guideMatch[1]));
+      } else {
+        renderHomeView();
+      }
+    }
+
+    
+    // Apply URL query parameters if arriving from a static guide page (?category=... or ?saved=1)
+    (function applyInitialQueryParams() {
+      const params = new URLSearchParams(window.location.search);
+      const cat = params.get("category");
+      if (cat && CATEGORIES.includes(cat)) {
+        state.category = cat;
+      }
+      if (params.get("saved") === "1") {
+        state.savedOnly = true;
+      }
+    })();
+
+    window.addEventListener("hashchange", renderRoute);
+    window.addEventListener("DOMContentLoaded", renderRoute);
+
+    // ==================== LEGAL MODAL ====================
+    const LEGAL_PAGES = {
+      about: {
+        title: "About FixFlow Hub",
+        body: `
+          <p><strong>FixFlow Hub</strong> provides clear, practical step-by-step troubleshooting guides, spreadsheet formulas, and software/developer fixes designed to help users resolve everyday technical problems quickly.</p>
+          <p>Each guide includes actionable steps, copyable commands or formulas, interactive verification checklists, and answers to common questions.</p>
+        `
+      },
+      contact: {
+        title: "Contact Us",
+        body: `
+          <p>Have feedback on a troubleshooting guide, spotted an error code nuance, or want to reach out regarding partnerships or advertising?</p>
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+            <p><strong>Support &amp; Editorial:</strong> support@fixflowhub.example</p>
+            <p><strong>Advertising &amp; Inquiries:</strong> ads@fixflowhub.example</p>
+          </div>
+        `
+      },
+      privacy: {
+        title: "Privacy Policy",
+        body: `
+          <p><strong>Effective Date:</strong> January 1, 2026</p>
+          <p>FixFlow Hub respects your privacy. Saved bookmarks and checklist progress are stored locally in your browser using <code>localStorage</code> and are not transmitted to a backend server by this application.</p>
+          <h3 class="font-bold text-slate-900">Google AdSense &amp; Cookies (Including DART)</h3>
+          <p>Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies (such as the DoubleClick DART cookie) enables it and its partners to serve ads to visitors based on their visit to this site and/or other sites on the Internet.</p>
+          <p>Users may opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-brand-600 underline">Google Ads Settings</a>.</p>
+          <h3 class="font-bold text-slate-900">GDPR &amp; CCPA Notice</h3>
+          <p>If you are located in the European Economic Area (EEA), the UK, or California (under CCPA/CPRA), you may have rights regarding data access, deletion, or ad personalization preferences. Because this site operates client-side without account registration or server-side personal profile storage, local browser storage can be cleared at any time in your browser settings.</p>
+        `
+      },
+      terms: {
+        title: "Terms & Conditions",
+        body: `
+          <p>By using FixFlow Hub, you agree to use all troubleshooting steps, commands, and formulas at your own discretion.</p>
+          <p>Always back up important files, documents, and databases before modifying system settings, registries, disk partitions, or production environments. Content is provided "as is" for informational purposes without warranty.</p>
+        `
+      }
+    };
+
+    function openLegalModal(key) {
+      const page = LEGAL_PAGES[key];
+      if (!page) return;
+      document.getElementById("legalModalTitle").textContent = page.title;
+      document.getElementById("legalModalBody").innerHTML = page.body;
+      document.getElementById("legalModal").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLegalModal() {
+      document.getElementById("legalModal").classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("legalModal").addEventListener("click", (e) => {
+      if (e.target.id === "legalModal") closeLegalModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLegalModal();
+    });
+  </script>
+</body>
+</html>
